@@ -319,192 +319,1120 @@ button{font-family:inherit;cursor:pointer;border:none}
 <script src="hdtn1-giong.js"></script>
 <script src="hdtn1-hinh.js"></script>
 <script>
-const CAU_DOC = ["Chào mừng các bạn đến với Em vui trải nghiệm, môn Hoạt động trải nghiệm!", "Các bạn được ba sao! Giỏi quá!", "Các bạn được hai sao! Cố lên nữa nhé!", "Các bạn được một sao! Mình cùng ôn lại nhé!", "Mình cùng ôn lại bài nhé!", "Chưa đúng rồi, các bạn thử lại nhé!", "Chào mừng các bạn đến với Chào Lớp Một!", "Xếp đúng thứ tự các bước làm quen với bạn mới.", "Làm quen với bạn mới: chào hỏi, giới thiệu bản thân, rồi hỏi về bạn.", "Bắt tay, chào hỏi là cách làm quen thân thiện với bạn mới. Đúng hay sai?", "Đúng rồi! Em vui vẻ chào hỏi, bắt tay để làm quen với bạn mới.", "Bạn nào có hành vi chưa tích cực trong giờ học? Các bạn chọn tranh A, B, C.", "Ngủ gật trong giờ học là chưa tích cực. Em cần chú ý nghe cô giảng bài.", "Trong giờ học, bạn muốn nói chuyện với em. Em sẽ làm gì? A. Nhắc bạn giữ trật tự, ra chơi rồi nói chuyện. B. Quay sang nói chuyện cùng bạn. C. Bỏ ra ngoài chơi.", "Trong giờ học, em chú ý nghe giảng và nhắc bạn giữ trật tự.", "Trong giờ chơi, bạn rủ hái quả trên cây, em nên đi cùng bạn. Đúng hay sai?", "Sai rồi! Em từ chối và khuyên bạn không hái quả, trèo cây để giữ an toàn.", "Việc nào nên làm trong giờ học, việc nào nên làm trong giờ chơi?", "Giờ nào việc nấy: giờ học chú ý học bài, giờ chơi vui chơi an toàn.", "Nối mỗi tình huống với cảm xúc của em.", "Được bố khen thì vui, gặp chó dữ thì sợ, bị bạn không chơi cùng thì buồn.", "Được bạn tặng quà sinh nhật, em cảm thấy thế nào? A. Vui mừng và nói lời cảm ơn. B. Tức giận. C. Sợ hãi.", "Em thể hiện cảm xúc vui mừng và cảm ơn bạn.", "Hành động nào thể hiện tình yêu thương?", "Quan tâm, giúp đỡ mọi người là thể hiện tình yêu thương.", "Bà đang ốm nằm trên giường. Em sẽ làm gì? A. Hỏi thăm, lấy nước cho bà và giữ yên lặng. B. Nô đùa ầm ĩ. C. Mặc kệ bà.", "Em quan tâm, chăm sóc bà bằng những việc làm phù hợp.", "Ủng hộ quần áo, sách vở cho bạn có hoàn cảnh khó khăn là thể hiện tình yêu thương. Đúng hay sai?", "Đúng rồi! Lá lành đùm lá rách, giúp đỡ bạn có hoàn cảnh khó khăn.", "Bạn nào đang giúp đỡ người khác? Các bạn chọn tranh A, B.", "Bạn đẩy xe lăn giúp bạn là thể hiện tình yêu thương. Hỏi han bạn đau chân cũng là việc làm đáng khen.", "Ngày 20 tháng 10, em có thể làm gì tặng bà, mẹ, cô giáo? A. Làm thiệp chúc mừng. B. Không làm gì. C. Đòi quà.", "Em làm thiệp tặng người phụ nữ em yêu quý nhân ngày Phụ nữ Việt Nam 20-10.", "Chào mừng các bạn đến với Trường Thân Thiện!", "Đâu là biểu hiện thân thiện với bạn?", "Cùng bạn đọc sách, chơi thể thao, hỏi thăm khi bạn ốm là thân thiện. Trêu bạn là không nên.", "Em thấy bạn bị ngã đau. Em sẽ làm gì? A. Đỡ bạn dậy, hỏi han và nhặt sách giúp bạn. B. Cười bạn. C. Bỏ đi chỗ khác.", "Em thể hiện sự thân thiện với bạn hằng ngày.", "Nối mỗi việc làm với điều Bác Hồ dạy.", "Nhặt giúp quả rơi: yêu đồng bào. Học bài, lau bàn: học tập tốt, lao động tốt. Rửa tay: giữ vệ sinh. Nhận lỗi làm vỡ cốc: thật thà, dũng cảm.", "Nhặt được tiền ai đánh rơi, em sẽ làm gì? A. Tìm người đánh mất hoặc đưa cô giáo để trả lại. B. Giữ lại tiêu. C. Vứt đi.", "Khiêm tốn, thật thà, dũng cảm — em làm theo Năm điều Bác Hồ dạy.", "«Trời lạnh lắm, con không rửa mặt đâu ạ!» — bạn làm vậy là giữ vệ sinh thật tốt. Đúng hay sai?", "Sai rồi! Dù trời lạnh em vẫn rửa mặt để giữ gìn vệ sinh thật tốt.", "Gặp cô giáo trên đường, em sẽ làm gì? A. Lễ phép chào cô. B. Lờ đi. C. Trốn sau bạn.", "Em kính yêu thầy cô, lễ phép chào hỏi khi gặp thầy cô.", "Cô giáo đang bê chồng sách nặng. Em sẽ làm gì? A. Xin phép giúp cô bê sách. B. Đứng nhìn. C. Chạy đi chơi.", "Thực hiện những việc làm thể hiện lòng kính yêu thầy cô.", "Trò chơi nào an toàn, trò chơi nào không an toàn?", "Không tham gia các trò chơi nguy hiểm hằng ngày.", "Trò chơi nào em không nên tham gia? Các bạn chọn tranh A, B.", "Trêu chó dễ bị chó cắn, rất nguy hiểm.", "Đâu là hành động bắt nạt? Các bạn chọn tranh A, B, C.", "Giật đồ của bạn là bắt nạt. Em cư xử thân thiện với bạn bè.", "Bạn lớn hơn đòi: «Đưa hộp bút đây!». Em sẽ làm gì? A. Nói «Dừng lại!» và mách thầy cô. B. Im lặng đưa hộp bút. C. Đánh nhau với bạn.", "Khi bị bắt nạt, em nói «Dừng lại!», mách thầy cô hoặc kêu người lớn giúp.", "Em tự rót nước sôi từ ấm vào phích là an toàn. Đúng hay sai?", "Sai rồi! Nước sôi dễ gây bỏng. Em nhờ người lớn giúp.", "Bạn nào đang dùng đồ dùng KHÔNG an toàn? Các bạn chọn tranh A, B, C.", "Chĩa kéo vào bạn rất nguy hiểm. Tưới cây, quét nhà là dùng đồ dùng phù hợp.", "Bạn buồn vì nghĩ: «Da mình không trắng, xấu quá!». Em sẽ nói gì? A. Bạn có nụ cười rất xinh, bạn rất đáng yêu!. B. Ừ, bạn xấu thật. C. Không nói gì.", "Em nói lời động viên giúp bạn tự tin về vẻ ngoài của mình.", "Em cần giữ vệ sinh cá nhân sạch sẽ hằng ngày. Đúng hay sai?", "Đúng rồi! Rửa mặt, đánh răng, rửa tay, tắm gội giúp em sạch sẽ, khoẻ mạnh.", "Việc nào giúp em giữ vệ sinh cá nhân?", "Rửa mặt, đánh răng, rửa tay, tắm gội giúp em sạch sẽ, khoẻ mạnh.", "Chào mừng các bạn đến với Vui Đón Xuân!", "Việc nào là ăn uống hợp lí, việc nào chưa hợp lí?", "Rèn luyện thói quen ăn uống hợp lí, vệ sinh an toàn.", "Chỉ thích uống nước ngọt là thói quen ăn uống tốt. Đúng hay sai?", "Sai rồi! Em nên uống nước đã đun sôi, ăn đủ chất.", "Bữa ăn thế nào là hợp lí? A. Ăn đủ chất: cơm, thịt, cá, trứng, rau, quả. B. Chỉ ăn thịt. C. Chỉ ăn bánh kẹo.", "Cùng bố mẹ lựa chọn thực phẩm tốt cho bữa ăn hằng ngày.", "Nối mỗi hoạt động với trang phục phù hợp.", "Em biết lựa chọn và sử dụng trang phục phù hợp.", "Đi học vào mùa đông, em chọn bộ trang phục nào? Các bạn chọn tranh A, B, C.", "Mùa đông lạnh, em mặc áo ấm, đội mũ len, quàng khăn.", "Em thích căn phòng nào? Các bạn chọn tranh A, B.", "Căn phòng gọn gàng, ngăn nắp nhìn sạch đẹp. Em cùng gia đình dọn dẹp nhà cửa để đón Tết.", "Việc nào nên làm để nhà cửa luôn gọn gàng?", "Em biết những việc nên làm để nhà cửa gọn gàng, ngăn nắp.", "Khi tặng quà Tết cho em, người thân mong muốn điều gì? A. Em học giỏi, ngoan ngoãn và đáng yêu. B. Em đòi thêm quà. C. Em khoe với bạn.", "Người thân chúc em năm mới học giỏi và ngoan.", "Cách ứng xử nào phù hợp khi nhận quà?", "Nhận quà bằng hai tay và nói lời cảm ơn. Không chê quà.", "«Cháu không thích áo này!» — nói vậy khi nhận quà là lịch sự. Đúng hay sai?", "Sai rồi! Dù quà thế nào, em cũng vui vẻ cảm ơn người tặng.", "Em có thể dùng tiền mừng tuổi vào việc gì có ích? A. Mua sách tặng bạn có hoàn cảnh khó khăn. B. Mua thật nhiều kẹo. C. Vứt lung tung.", "Em chia sẻ dự định sử dụng quà và tiền mừng tuổi hợp lí.", "Việc làm nào thể hiện quan hệ tốt với hàng xóm?", "Em ứng xử thân thiện, kính trọng với những người hàng xóm.", "Bác Hùng mới chuyển đến gần nhà. Em sẽ làm gì? A. Lễ phép chào bác. B. Không chào. C. Trốn vào nhà.", "Em chào hỏi lễ phép, thân thiện với hàng xóm mới.", "Chào mừng các bạn đến với Quê Hương Xanh!", "Đâu là hoạt động xã hội em có thể tham gia?", "Em biết những hoạt động xã hội có thể tham gia: tuổi nhỏ làm việc nhỏ.", "Thu gom giấy vụn, vỏ hộp là một kế hoạch nhỏ có ích. Đúng hay sai?", "Đúng rồi! Em tham gia làm kế hoạch nhỏ ở lớp: thu gom giấy vụn, vỏ hộp.", "Các bạn vùng bị lũ lụt gặp nhiều khó khăn. Em có thể làm gì? A. Góp sách vở, quần áo ủng hộ các bạn. B. Không quan tâm. C. Chê các bạn.", "Em giúp đỡ bạn có hoàn cảnh khó khăn bằng việc làm phù hợp.", "Nối mỗi bức tranh với cảnh đẹp thiên nhiên.", "Quê hương có nhiều cảnh đẹp. Em biết giới thiệu cảnh đẹp quê hương.", "Các bạn đang tham gia hoạt động gì? A. Chăm sóc cây: tưới cây, nhổ cỏ. B. Bẻ cành cây. C. Hái hoa.", "Tích cực tham gia chăm sóc cây trong trường: tưới cây, nhổ cỏ.", "Bạn nào đang làm hại cây? Các bạn chọn tranh A, B, C.", "Khắc hình lên cây làm cây bị thương. Em khuyên bạn bảo vệ cây xanh.", "Em thấy cây đang bị héo. Em sẽ làm gì? A. Tưới nước cho cây. B. Bẻ cành cây. C. Mặc kệ.", "Em tham gia các hoạt động bảo vệ cảnh quan thiên nhiên.", "Việc nào bảo vệ cảnh quan thiên nhiên?", "Em thực hiện việc làm để bảo vệ cảnh quan thiên nhiên.", "Nơi nào chưa sạch, đẹp? Các bạn chọn tranh A, B, C.", "Vứt rác bừa bãi làm môi trường bẩn, có mùi hôi, hại sức khoẻ.", "Chạy vào bãi cỏ có biển «Cấm giẫm lên cỏ» là đúng. Đúng hay sai?", "Sai rồi! Em không giẫm lên cỏ, cùng giữ gìn môi trường sạch, đẹp.", "Bạn ăn quà xong vứt vỏ xuống đất. Em sẽ làm gì? A. Nhắc bạn nhặt rác bỏ vào thùng rác. B. Vứt rác theo bạn. C. Không nói gì.", "Em nhắc bạn bỏ rác đúng nơi quy định để giữ môi trường sạch, đẹp.", "Chúng mình cần hạn chế sử dụng túi ni lông để bảo vệ môi trường. Đúng hay sai?", "Đúng rồi! Em vận động người thân, bạn bè bảo vệ môi trường.", "Bạn nào đang giữ gìn môi trường sạch, đẹp? Các bạn chọn tranh A, B.", "Quét dọn sân trường là giữ gìn môi trường sạch, đẹp."];
-</script>
-<script>
 // NGÂN HÀNG CÂU HỎI — chỉ lấy từ SGK Hoạt động trải nghiệm 1 (Kết nối tri thức với cuộc sống)
 const DAO = [
- { ma:"gk1", ten:"Chào Lớp Một", phan:"Giữa học kì 1", chude:"Chủ đề 1. Chào năm học mới · 2. Em biết yêu thương (Bài 1–4, tuần 1–8)", mau:"#ff7b54", mau2:"#ffc7a8", bieu:"🎒",
-  cau:[
-   {loai:"sapxep", bai:"Bài 1 · tr.7", hoi:"Xếp đúng thứ tự các bước làm quen với bạn mới.",
-    buoc:[{hinh:"lq1",ten:"Chào hỏi"},{hinh:"lq2",ten:"Giới thiệu bản thân"},{hinh:"lq3",ten:"Hỏi về bạn"}],
-    giai:"Làm quen với bạn mới: chào hỏi, giới thiệu bản thân, rồi hỏi về bạn."},
-   {loai:"dungsai", bai:"Bài 1 · tr.7", hinh:"lq_bat", hoi:"Bắt tay, chào hỏi là cách làm quen thân thiện với bạn mới.", dung:true,
-    giai:"Đúng rồi! Em vui vẻ chào hỏi, bắt tay để làm quen với bạn mới."},
-   {loai:"chonhinh", bai:"Bài 2 · tr.11", hoi:"Bạn nào có hành vi chưa tích cực trong giờ học?", hinhs:["gh1","th_ngu","gh3"], dung:1,
-    giai:"Ngủ gật trong giờ học là chưa tích cực. Em cần chú ý nghe cô giảng bài."},
-   {loai:"chon", bai:"Bài 2 · tr.10", hinh:"th_noi", hoi:"Trong giờ học, bạn muốn nói chuyện với em. Em sẽ làm gì?",
-    chon:["Nhắc bạn giữ trật tự, ra chơi rồi nói chuyện","Quay sang nói chuyện cùng bạn","Bỏ ra ngoài chơi"], dung:0,
-    giai:"Trong giờ học, em chú ý nghe giảng và nhắc bạn giữ trật tự."},
-   {loai:"dungsai", bai:"Bài 2 · tr.10", hinh:"th_qua", hoi:"Trong giờ chơi, bạn rủ hái quả trên cây, em nên đi cùng bạn.", dung:false,
-    giai:"Sai rồi! Em từ chối và khuyên bạn không hái quả, trèo cây để giữ an toàn."},
-   {loai:"keotha", bai:"Bài 2 · tr.9", hoi:"Việc nào nên làm trong giờ học, việc nào nên làm trong giờ chơi?",
-    nhom:["📖 Giờ học","⚽ Giờ chơi"],
-    the:[{hinh:"gh1",ten:"Chú ý nghe cô giảng",vao:[0]},{hinh:"gh4",ten:"Chơi cùng bạn ở sân trường",vao:[1]},
-         {hinh:"gh3",ten:"Thảo luận nhóm",vao:[0]},{hinh:"gh2",ten:"Ngồi chơi ở hành lang",vao:[1]}],
-    giai:"Giờ nào việc nấy: giờ học chú ý học bài, giờ chơi vui chơi an toàn."},
-   {loai:"noi", bai:"Bài 3 · tr.15", hoi:"Nối mỗi tình huống với cảm xúc của em.",
-    trai:[{hinh:"cx_vui"},{hinh:"cx_so"},{hinh:"cx_buon"}],
-    phai:["😊 Vui vẻ, tự hào","😨 Sợ hãi","😢 Buồn"],
-    giai:"Được bố khen thì vui, gặp chó dữ thì sợ, bị bạn không chơi cùng thì buồn."},
-   {loai:"chon", bai:"Bài 3 · tr.16", hinh:"cx_qua", hoi:"Được bạn tặng quà sinh nhật, em cảm thấy thế nào?",
-    chon:["Vui mừng và nói lời cảm ơn","Tức giận","Sợ hãi"], dung:0,
-    giai:"Em thể hiện cảm xúc vui mừng và cảm ơn bạn."},
-   {loai:"keotha", bai:"Bài 4 · tr.17–20", hoi:"Hành động nào thể hiện tình yêu thương?",
-    nhom:["😊 Yêu thương","☹️ Chưa yêu thương"],
-    the:[{hinh:"yt1",ten:"Hỏi han bạn bị ngã",vao:[0]},{hinh:"yt2",ten:"Mời bà uống nước",vao:[0]},{hinh:"yt3",ten:"Quạt cho ông",vao:[0]},
-         {hinh:"tt3",ten:"Trêu bạn khóc",vao:[1]}],
-    giai:"Quan tâm, giúp đỡ mọi người là thể hiện tình yêu thương."},
-   {loai:"chon", bai:"Bài 4 · tr.18", hinh:"yt_ba", hoi:"Bà đang ốm nằm trên giường. Em sẽ làm gì?",
-    chon:["Hỏi thăm, lấy nước cho bà và giữ yên lặng","Nô đùa ầm ĩ","Mặc kệ bà"], dung:0,
-    giai:"Em quan tâm, chăm sóc bà bằng những việc làm phù hợp."},
-   {loai:"dungsai", bai:"Bài 4 · tr.16", hinh:"yt_ung", hoi:"Ủng hộ quần áo, sách vở cho bạn có hoàn cảnh khó khăn là thể hiện tình yêu thương.", dung:true,
-    giai:"Đúng rồi! Lá lành đùm lá rách, giúp đỡ bạn có hoàn cảnh khó khăn."},
-   {loai:"chonhinh", bai:"Bài 4 · tr.20", hoi:"Bạn nào đang giúp đỡ người khác?", hinhs:["yt_xelan","yt_nang"], dung:0,
-    giai:"Bạn đẩy xe lăn giúp bạn là thể hiện tình yêu thương. Hỏi han bạn đau chân cũng là việc làm đáng khen."},
-   {loai:"chon", bai:"Bài 4 · tr.19", hinh:"yt_thiep", hoi:"Ngày 20 tháng 10, em có thể làm gì tặng bà, mẹ, cô giáo?",
-    chon:["Làm thiệp chúc mừng","Không làm gì","Đòi quà"], dung:0,
-    giai:"Em làm thiệp tặng người phụ nữ em yêu quý nhân ngày Phụ nữ Việt Nam 20-10."}
-  ]},
- { ma:"ck1", ten:"Trường Thân Thiện", phan:"Cuối học kì 1", chude:"Chủ đề 3. Truyền thống trường em · 4. An toàn cho em · 5. Em quý trọng bản thân (Bài 5–12, tuần 9–18)", mau:"#3a86ff", mau2:"#a9c8ff", bieu:"🏫",
-  cau:[
-   {loai:"keotha", bai:"Bài 5 · tr.23", hoi:"Đâu là biểu hiện thân thiện với bạn?",
-    nhom:["😊 Thân thiện","☹️ Chưa thân thiện"],
-    the:[{hinh:"tt1",ten:"Cùng bạn đọc sách",vao:[0]},{hinh:"tt2",ten:"Cùng bạn chơi thể thao",vao:[0]},{hinh:"tt3",ten:"Trêu bạn",vao:[1]},{hinh:"tt4",ten:"Hỏi thăm khi bạn ốm",vao:[0]}],
-    giai:"Cùng bạn đọc sách, chơi thể thao, hỏi thăm khi bạn ốm là thân thiện. Trêu bạn là không nên."},
-   {loai:"chon", bai:"Bài 5 · tr.24", hinh:"tt_nga", hoi:"Em thấy bạn bị ngã đau. Em sẽ làm gì?",
-    chon:["Đỡ bạn dậy, hỏi han và nhặt sách giúp bạn","Cười bạn","Bỏ đi chỗ khác"], dung:0,
-    giai:"Em thể hiện sự thân thiện với bạn hằng ngày."},
-   {loai:"noi", bai:"Bài 6 · tr.26", hoi:"Nối mỗi việc làm với điều Bác Hồ dạy.",
-    trai:[{hinh:"bh1"},{hinh:"bh2"},{hinh:"bh4"},{hinh:"bh5"}],
-    phai:["Yêu Tổ quốc, yêu đồng bào","Học tập tốt, lao động tốt","Giữ gìn vệ sinh thật tốt","Khiêm tốn, thật thà, dũng cảm"],
-    giai:"Nhặt giúp quả rơi: yêu đồng bào. Học bài, lau bàn: học tập tốt, lao động tốt. Rửa tay: giữ vệ sinh. Nhận lỗi làm vỡ cốc: thật thà, dũng cảm."},
-   {loai:"chon", bai:"Bài 6 · tr.27", hinh:"bh_tien", hoi:"Nhặt được tiền ai đánh rơi, em sẽ làm gì?",
-    chon:["Tìm người đánh mất hoặc đưa cô giáo để trả lại","Giữ lại tiêu","Vứt đi"], dung:0,
-    giai:"Khiêm tốn, thật thà, dũng cảm — em làm theo Năm điều Bác Hồ dạy."},
-   {loai:"dungsai", bai:"Bài 6 · tr.27", hinh:"bh_mat", hoi:"«Trời lạnh lắm, con không rửa mặt đâu ạ!» — bạn làm vậy là giữ vệ sinh thật tốt.", dung:false,
-    giai:"Sai rồi! Dù trời lạnh em vẫn rửa mặt để giữ gìn vệ sinh thật tốt."},
-   {loai:"chon", bai:"Bài 7 · tr.30", hinh:"tc_chao", hoi:"Gặp cô giáo trên đường, em sẽ làm gì?",
-    chon:["Lễ phép chào cô","Lờ đi","Trốn sau bạn"], dung:0,
-    giai:"Em kính yêu thầy cô, lễ phép chào hỏi khi gặp thầy cô."},
-   {loai:"chon", bai:"Bài 7 · tr.30", hinh:"tc_sach", hoi:"Cô giáo đang bê chồng sách nặng. Em sẽ làm gì?",
-    chon:["Xin phép giúp cô bê sách","Đứng nhìn","Chạy đi chơi"], dung:0,
-    giai:"Thực hiện những việc làm thể hiện lòng kính yêu thầy cô."},
-   {loai:"keotha", bai:"Bài 8 · tr.33", hoi:"Trò chơi nào an toàn, trò chơi nào không an toàn?",
-    nhom:["😊 An toàn","☹️ Không an toàn"],
-    the:[{hinh:"vc1",ten:"Đá bóng ở sân",vao:[0]},{hinh:"vc2",ten:"Trèo cây",vao:[1]},{hinh:"vc3",ten:"Nhảy dây",vao:[0]},
-         {hinh:"vc4",ten:"Xô đẩy bạn",vao:[1]},{hinh:"vc5",ten:"Kéo co",vao:[0]},{hinh:"vc6",ten:"Trèo qua cửa sổ",vao:[1]}],
-    giai:"Không tham gia các trò chơi nguy hiểm hằng ngày."},
-   {loai:"chonhinh", bai:"Bài 8 · tr.35", hoi:"Trò chơi nào em không nên tham gia?", hinhs:["vc_cho","vc1"], dung:0,
-    giai:"Trêu chó dễ bị chó cắn, rất nguy hiểm."},
-   {loai:"chonhinh", bai:"Bài 9 · tr.37", hoi:"Đâu là hành động bắt nạt?", hinhs:["tt1","bn4","vc5"], dung:1,
-    giai:"Giật đồ của bạn là bắt nạt. Em cư xử thân thiện với bạn bè."},
-   {loai:"chon", bai:"Bài 9 · tr.38", hinh:"bn_hop", hoi:"Bạn lớn hơn đòi: «Đưa hộp bút đây!». Em sẽ làm gì?",
-    chon:["Nói «Dừng lại!» và mách thầy cô","Im lặng đưa hộp bút","Đánh nhau với bạn"], dung:0,
-    giai:"Khi bị bắt nạt, em nói «Dừng lại!», mách thầy cô hoặc kêu người lớn giúp."},
-   {loai:"dungsai", bai:"Bài 10 · tr.40", hinh:"dd_soi", hoi:"Em tự rót nước sôi từ ấm vào phích là an toàn.", dung:false,
-    giai:"Sai rồi! Nước sôi dễ gây bỏng. Em nhờ người lớn giúp."},
-   {loai:"chonhinh", bai:"Bài 10 · tr.41", hoi:"Bạn nào đang dùng đồ dùng KHÔNG an toàn?", hinhs:["dd_tuoi","dd_keo","dd_quet"], dung:1,
-    giai:"Chĩa kéo vào bạn rất nguy hiểm. Tưới cây, quét nhà là dùng đồ dùng phù hợp."},
-   {loai:"chon", bai:"Bài 11 · tr.44", hinh:"cd_trang", hoi:"Bạn buồn vì nghĩ: «Da mình không trắng, xấu quá!». Em sẽ nói gì?",
-    chon:["Bạn có nụ cười rất xinh, bạn rất đáng yêu!","Ừ, bạn xấu thật","Không nói gì"], dung:0,
-    giai:"Em nói lời động viên giúp bạn tự tin về vẻ ngoài của mình."},
-   {loai:"dungsai", bai:"Bài 12 · tr.47", hinh:"vs_goi", hoi:"Em cần giữ vệ sinh cá nhân sạch sẽ hằng ngày.", dung:true,
-    giai:"Đúng rồi! Rửa mặt, đánh răng, rửa tay, tắm gội giúp em sạch sẽ, khoẻ mạnh."},
-   {loai:"keotha", bai:"Bài 12 · tr.46", hoi:"Việc nào giúp em giữ vệ sinh cá nhân?",
-    nhom:["😊 Nên làm","☹️ Không nên"],
-    the:[{hinh:"vs_mat",ten:"Rửa mặt",vao:[0]},{hinh:"vs_rang",ten:"Đánh răng",vao:[0]},{hinh:"vs_tay",ten:"Rửa tay",vao:[0]},
-         {hinh:"vs_goi",ten:"Tắm gội",vao:[0]},{hinh:"bh_mat",ten:"Không rửa mặt vì trời lạnh",vao:[1]}],
-    giai:"Rửa mặt, đánh răng, rửa tay, tắm gội giúp em sạch sẽ, khoẻ mạnh."}
-  ]},
- { ma:"gk2", ten:"Vui Đón Xuân", phan:"Giữa học kì 2", chude:"Chủ đề 5. Em quý trọng bản thân · 6. Vui đón mùa xuân · 7. Tham gia hoạt động cộng đồng (Bài 13–17, tuần 19–26)", mau:"#e5383b", mau2:"#ffb3b5", bieu:"🌸",
-  cau:[
-   {loai:"keotha", bai:"Bài 13 · tr.48–49", hoi:"Việc nào là ăn uống hợp lí, việc nào chưa hợp lí?",
-    nhom:["😊 Hợp lí","☹️ Chưa hợp lí"],
-    the:[{hinh:"an_bua",ten:"Ăn đúng bữa",vao:[0]},{hinh:"an_thit",ten:"Chỉ thích ăn thịt",vao:[1]},{hinh:"an_nuoc",ten:"Uống nước đun sôi",vao:[0]},
-         {hinh:"an_no",ten:"Không ăn quá no",vao:[0]},{hinh:"an_du",ten:"Ăn đủ chất",vao:[0]},{hinh:"an_ngot",ten:"Chỉ thích uống nước ngọt",vao:[1]}],
-    giai:"Rèn luyện thói quen ăn uống hợp lí, vệ sinh an toàn."},
-   {loai:"dungsai", bai:"Bài 13 · tr.49", hinh:"an_ngot", hoi:"Chỉ thích uống nước ngọt là thói quen ăn uống tốt.", dung:false,
-    giai:"Sai rồi! Em nên uống nước đã đun sôi, ăn đủ chất."},
-   {loai:"chon", bai:"Bài 13 · tr.49", hinh:"an_du", hoi:"Bữa ăn thế nào là hợp lí?",
-    chon:["Ăn đủ chất: cơm, thịt, cá, trứng, rau, quả","Chỉ ăn thịt","Chỉ ăn bánh kẹo"], dung:0,
-    giai:"Cùng bố mẹ lựa chọn thực phẩm tốt cho bữa ăn hằng ngày."},
-   {loai:"noi", bai:"Bài 14 · tr.51", hoi:"Nối mỗi hoạt động với trang phục phù hợp.",
-    trai:[{hinh:"tr1"},{hinh:"tr2"},{hinh:"tr4"},{hinh:"tr5"}],
-    phai:["Áo cộc, quần sooc — đi học mùa hè","Quần áo thể thao — chơi đá bóng","Áo ấm, mũ len — đi học mùa đông","Quần áo gọn gàng — làm việc nhà"],
-    giai:"Em biết lựa chọn và sử dụng trang phục phù hợp."},
-   {loai:"chonhinh", bai:"Bài 14 · tr.52", hoi:"Đi học vào mùa đông, em chọn bộ trang phục nào?", hinhs:["td_he","td_dong","td_tt"], dung:1,
-    giai:"Mùa đông lạnh, em mặc áo ấm, đội mũ len, quàng khăn."},
-   {loai:"chonhinh", bai:"Bài 15 · tr.55", hoi:"Em thích căn phòng nào?", hinhs:["nha_bua","nha_gon"], dung:1,
-    giai:"Căn phòng gọn gàng, ngăn nắp nhìn sạch đẹp. Em cùng gia đình dọn dẹp nhà cửa để đón Tết."},
-   {loai:"keotha", bai:"Bài 15 · tr.55–56", hoi:"Việc nào nên làm để nhà cửa luôn gọn gàng?",
-    nhom:["😊 Nên làm","☹️ Không nên"],
-    the:[{hinh:"nha_khan",ten:"Treo khăn ngay ngắn",vao:[0]},{hinh:"nha_dep",ten:"Vứt dép lung tung",vao:[1]},{hinh:"nha3",ten:"Gấp quần áo",vao:[0]},
-         {hinh:"nha4",ten:"Cất đồ chơi vào hộp",vao:[0]},{hinh:"nha5",ten:"Bày bừa khi xem ti vi",vao:[1]},{hinh:"nha6",ten:"Bàn học gọn gàng",vao:[0]}],
-    giai:"Em biết những việc nên làm để nhà cửa gọn gàng, ngăn nắp."},
-   {loai:"chon", bai:"Bài 16 · tr.59", hinh:"qua1", hoi:"Khi tặng quà Tết cho em, người thân mong muốn điều gì?",
-    chon:["Em học giỏi, ngoan ngoãn và đáng yêu","Em đòi thêm quà","Em khoe với bạn"], dung:0,
-    giai:"Người thân chúc em năm mới học giỏi và ngoan."},
-   {loai:"keotha", bai:"Bài 16 · tr.60", hoi:"Cách ứng xử nào phù hợp khi nhận quà?",
-    nhom:["😊 Phù hợp","☹️ Chưa phù hợp"],
-    the:[{hinh:"lq_1",ten:"Hai tay nhận, cảm ơn",vao:[0]},{hinh:"lq_2",ten:"Chê món quà",vao:[1]},{hinh:"lq_3",ten:"Xin phép mẹ trước khi nhận",vao:[0]},
-         {hinh:"lq_4",ten:"Một tay giật lấy quà",vao:[1]}],
-    giai:"Nhận quà bằng hai tay và nói lời cảm ơn. Không chê quà."},
-   {loai:"dungsai", bai:"Bài 16 · tr.60", hinh:"lq_2", hoi:"«Cháu không thích áo này!» — nói vậy khi nhận quà là lịch sự.", dung:false,
-    giai:"Sai rồi! Dù quà thế nào, em cũng vui vẻ cảm ơn người tặng."},
-   {loai:"chon", bai:"Bài 16 · tr.62", hinh:"qua_tien", hoi:"Em có thể dùng tiền mừng tuổi vào việc gì có ích?",
-    chon:["Mua sách tặng bạn có hoàn cảnh khó khăn","Mua thật nhiều kẹo","Vứt lung tung"], dung:0,
-    giai:"Em chia sẻ dự định sử dụng quà và tiền mừng tuổi hợp lí."},
-   {loai:"keotha", bai:"Bài 17 · tr.64", hoi:"Việc làm nào thể hiện quan hệ tốt với hàng xóm?",
-    nhom:["😊 Nên làm","☹️ Không nên"],
-    the:[{hinh:"hx1",ten:"Chào hỏi lễ phép",vao:[0]},{hinh:"hx2",ten:"Giúp đỡ hàng xóm",vao:[0]},{hinh:"hx3",ten:"Thăm hỏi hàng xóm",vao:[0]},
-         {hinh:"hx4",ten:"Trêu vật nuôi nhà hàng xóm",vao:[1]},{hinh:"hx5",ten:"Chơi thân thiện với bạn hàng xóm",vao:[0]}],
-    giai:"Em ứng xử thân thiện, kính trọng với những người hàng xóm."},
-   {loai:"chon", bai:"Bài 17 · tr.66", hinh:"hx_bac", hoi:"Bác Hùng mới chuyển đến gần nhà. Em sẽ làm gì?",
-    chon:["Lễ phép chào bác","Không chào","Trốn vào nhà"], dung:0,
-    giai:"Em chào hỏi lễ phép, thân thiện với hàng xóm mới."}
-  ]},
- { ma:"ck2", ten:"Quê Hương Xanh", phan:"Cuối học kì 2", chude:"Chủ đề 7. Tham gia hoạt động cộng đồng · 8. Quê hương tươi đẹp · 9. Em bảo vệ môi trường (Bài 18–21, tuần 27–35)", mau:"#2a9d8f", mau2:"#a8e6dc", bieu:"🌳",
-  cau:[
-   {loai:"keotha", bai:"Bài 18 · tr.67–68", hoi:"Đâu là hoạt động xã hội em có thể tham gia?",
-    nhom:["😊 Nên tham gia","☹️ Không nên"],
-    the:[{hinh:"xh1",ten:"Dành tiền mừng tuổi tặng bạn khó khăn",vao:[0]},{hinh:"xh2",ten:"Nhặt rác ở nơi công cộng",vao:[0]},
-         {hinh:"xh3",ten:"Tặng sách vở cho bạn",vao:[0]},{hinh:"xh4",ten:"Gom quần áo tặng vùng lũ",vao:[0]},{hinh:"bv_khac",ten:"Khắc hình lên cây",vao:[1]}],
-    giai:"Em biết những hoạt động xã hội có thể tham gia: tuổi nhỏ làm việc nhỏ."},
-   {loai:"dungsai", bai:"Bài 18 · tr.68", hinh:"xh_giay", hoi:"Thu gom giấy vụn, vỏ hộp là một kế hoạch nhỏ có ích.", dung:true,
-    giai:"Đúng rồi! Em tham gia làm kế hoạch nhỏ ở lớp: thu gom giấy vụn, vỏ hộp."},
-   {loai:"chon", bai:"Bài 18 · tr.69", hinh:"xh_lut", hoi:"Các bạn vùng bị lũ lụt gặp nhiều khó khăn. Em có thể làm gì?",
-    chon:["Góp sách vở, quần áo ủng hộ các bạn","Không quan tâm","Chê các bạn"], dung:0,
-    giai:"Em giúp đỡ bạn có hoàn cảnh khó khăn bằng việc làm phù hợp."},
-   {loai:"noi", bai:"Bài 19 · tr.72", hoi:"Nối mỗi bức tranh với cảnh đẹp thiên nhiên.",
-    trai:[{hinh:"qh_vinh"},{hinh:"qh_bien"},{hinh:"qh_nui"},{hinh:"qh_ruong"}],
-    phai:["Vịnh có hòn đá giữa biển","Bãi biển cát vàng","Núi non hùng vĩ","Ruộng bậc thang"],
-    giai:"Quê hương có nhiều cảnh đẹp. Em biết giới thiệu cảnh đẹp quê hương."},
-   {loai:"chon", bai:"Bài 19 · tr.71", hinh:"qh_cay", hoi:"Các bạn đang tham gia hoạt động gì?",
-    chon:["Chăm sóc cây: tưới cây, nhổ cỏ","Bẻ cành cây","Hái hoa"], dung:0,
-    giai:"Tích cực tham gia chăm sóc cây trong trường: tưới cây, nhổ cỏ."},
-   {loai:"chonhinh", bai:"Bài 20 · tr.78", hoi:"Bạn nào đang làm hại cây?", hinhs:["bv_tuoi2","bv_khac","bv_trong"], dung:1,
-    giai:"Khắc hình lên cây làm cây bị thương. Em khuyên bạn bảo vệ cây xanh."},
-   {loai:"chon", bai:"Bài 20 · tr.78", hinh:"bv_heo", hoi:"Em thấy cây đang bị héo. Em sẽ làm gì?",
-    chon:["Tưới nước cho cây","Bẻ cành cây","Mặc kệ"], dung:0,
-    giai:"Em tham gia các hoạt động bảo vệ cảnh quan thiên nhiên."},
-   {loai:"keotha", bai:"Bài 20 · tr.76–79", hoi:"Việc nào bảo vệ cảnh quan thiên nhiên?",
-    nhom:["😊 Bảo vệ","☹️ Làm hại"],
-    the:[{hinh:"bv_trong",ten:"Trồng cây",vao:[0]},{hinh:"bv_tuoi",ten:"Tưới cây",vao:[0]},{hinh:"bv_khac",ten:"Khắc lên cây",vao:[1]},
-         {hinh:"bv_rao",ten:"Làm hàng rào bảo vệ cây non",vao:[0]},{hinh:"mt_co",ten:"Giẫm lên cỏ",vao:[1]}],
-    giai:"Em thực hiện việc làm để bảo vệ cảnh quan thiên nhiên."},
-   {loai:"chonhinh", bai:"Bài 21 · tr.81", hoi:"Nơi nào chưa sạch, đẹp?", hinhs:["mt_ho","mt_rac","mt_dong"], dung:1,
-    giai:"Vứt rác bừa bãi làm môi trường bẩn, có mùi hôi, hại sức khoẻ."},
-   {loai:"dungsai", bai:"Bài 21 · tr.83", hinh:"mt_co", hoi:"Chạy vào bãi cỏ có biển «Cấm giẫm lên cỏ» là đúng.", dung:false,
-    giai:"Sai rồi! Em không giẫm lên cỏ, cùng giữ gìn môi trường sạch, đẹp."},
-   {loai:"chon", bai:"Bài 21 · tr.85", hinh:"mt_ghe", hoi:"Bạn ăn quà xong vứt vỏ xuống đất. Em sẽ làm gì?",
-    chon:["Nhắc bạn nhặt rác bỏ vào thùng rác","Vứt rác theo bạn","Không nói gì"], dung:0,
-    giai:"Em nhắc bạn bỏ rác đúng nơi quy định để giữ môi trường sạch, đẹp."},
-   {loai:"dungsai", bai:"Bài 21 · tr.85", hinh:"mt_tui", hoi:"Chúng mình cần hạn chế sử dụng túi ni lông để bảo vệ môi trường.", dung:true,
-    giai:"Đúng rồi! Em vận động người thân, bạn bè bảo vệ môi trường."},
-   {loai:"chonhinh", bai:"Bài 21 · tr.83", hoi:"Bạn nào đang giữ gìn môi trường sạch, đẹp?", hinhs:["mt_co","mt_quet"], dung:1,
-    giai:"Quét dọn sân trường là giữ gìn môi trường sạch, đẹp."}
-  ]}
+ {
+  "ma": "gk1",
+  "ten": "Chào Lớp Một",
+  "phan": "Giữa học kì 1",
+  "chude": "Chủ đề 1. Chào năm học mới · 2. Em biết yêu thương (Bài 1–4, tuần 1–8)",
+  "mau": "#ff7b54",
+  "mau2": "#ffc7a8",
+  "bieu": "🎒",
+  "cau": [
+   {
+    "loai": "sapxep",
+    "bai": "Bài 1 · tr.7",
+    "hoi": "Xếp đúng thứ tự các bước làm quen với bạn mới.",
+    "buoc": [
+     {
+      "hinh": "lq1",
+      "ten": "Chào hỏi"
+     },
+     {
+      "hinh": "lq2",
+      "ten": "Giới thiệu bản thân"
+     },
+     {
+      "hinh": "lq3",
+      "ten": "Hỏi về bạn"
+     }
+    ],
+    "giai": "Làm quen với bạn mới: chào hỏi, giới thiệu bản thân, rồi hỏi về bạn."
+   },
+   {
+    "loai": "dungsai",
+    "bai": "Bài 1 · tr.7",
+    "hinh": "lq_bat",
+    "hoi": "Bắt tay, chào hỏi là cách làm quen thân thiện với bạn mới.",
+    "dung": true,
+    "giai": "Đúng rồi! Em vui vẻ chào hỏi, bắt tay để làm quen với bạn mới."
+   },
+   {
+    "loai": "chonhinh",
+    "bai": "Bài 2 · tr.11",
+    "hoi": "Bạn nào có hành vi chưa tích cực trong giờ học?",
+    "hinhs": [
+     "gh1",
+     "th_ngu",
+     "gh3"
+    ],
+    "dung": 1,
+    "giai": "Ngủ gật trong giờ học là chưa tích cực. Em cần chú ý nghe cô giảng bài."
+   },
+   {
+    "loai": "chon",
+    "bai": "Bài 2 · tr.10",
+    "hinh": "th_noi",
+    "hoi": "Trong giờ học, bạn muốn nói chuyện với em. Em sẽ làm gì?",
+    "chon": [
+     "Nhắc bạn giữ trật tự, ra chơi rồi nói chuyện",
+     "Bỏ ra ngoài chơi",
+     "Quay sang nói chuyện cùng bạn"
+    ],
+    "dung": 0,
+    "giai": "Trong giờ học, em chú ý nghe giảng và nhắc bạn giữ trật tự."
+   },
+   {
+    "loai": "dungsai",
+    "bai": "Bài 2 · tr.10",
+    "hinh": "th_qua",
+    "hoi": "Trong giờ chơi, bạn rủ hái quả trên cây, em nên đi cùng bạn.",
+    "dung": false,
+    "giai": "Sai rồi! Em từ chối và khuyên bạn không hái quả, trèo cây để giữ an toàn."
+   },
+   {
+    "loai": "keotha",
+    "bai": "Bài 2 · tr.9",
+    "hoi": "Việc nào nên làm trong giờ học, việc nào nên làm trong giờ chơi?",
+    "nhom": [
+     "📖 Giờ học",
+     "⚽ Giờ chơi"
+    ],
+    "the": [
+     {
+      "hinh": "gh1",
+      "ten": "Chú ý nghe cô giảng",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "gh4",
+      "ten": "Chơi cùng bạn ở sân trường",
+      "vao": [
+       1
+      ]
+     },
+     {
+      "hinh": "gh3",
+      "ten": "Thảo luận nhóm",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "gh2",
+      "ten": "Ngồi chơi ở hành lang",
+      "vao": [
+       1
+      ]
+     }
+    ],
+    "giai": "Giờ nào việc nấy: giờ học chú ý học bài, giờ chơi vui chơi an toàn."
+   },
+   {
+    "loai": "noi",
+    "bai": "Bài 3 · tr.15",
+    "hoi": "Nối mỗi tình huống với cảm xúc của em.",
+    "trai": [
+     {
+      "hinh": "cx_vui"
+     },
+     {
+      "hinh": "cx_so"
+     },
+     {
+      "hinh": "cx_buon"
+     }
+    ],
+    "phai": [
+     "😊 Vui vẻ, tự hào",
+     "😨 Sợ hãi",
+     "😢 Buồn"
+    ],
+    "giai": "Được bố khen thì vui, gặp chó dữ thì sợ, bị bạn không chơi cùng thì buồn."
+   },
+   {
+    "loai": "chon",
+    "bai": "Bài 3 · tr.16",
+    "hinh": "cx_qua",
+    "hoi": "Được bạn tặng quà sinh nhật, em cảm thấy thế nào?",
+    "chon": [
+     "Tức giận",
+     "Vui mừng và nói lời cảm ơn",
+     "Sợ hãi"
+    ],
+    "dung": 1,
+    "giai": "Em thể hiện cảm xúc vui mừng và cảm ơn bạn."
+   },
+   {
+    "loai": "keotha",
+    "bai": "Bài 4 · tr.17–20",
+    "hoi": "Hành động nào thể hiện tình yêu thương?",
+    "nhom": [
+     "😊 Yêu thương",
+     "☹️ Chưa yêu thương"
+    ],
+    "the": [
+     {
+      "hinh": "yt1",
+      "ten": "Hỏi han bạn bị ngã",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "yt2",
+      "ten": "Mời bà uống nước",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "yt3",
+      "ten": "Quạt cho ông",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "tt3",
+      "ten": "Trêu bạn khóc",
+      "vao": [
+       1
+      ]
+     }
+    ],
+    "giai": "Quan tâm, giúp đỡ mọi người là thể hiện tình yêu thương."
+   },
+   {
+    "loai": "chon",
+    "bai": "Bài 4 · tr.18",
+    "hinh": "yt_ba",
+    "hoi": "Bà đang ốm nằm trên giường. Em sẽ làm gì?",
+    "chon": [
+     "Hỏi thăm, lấy nước cho bà và giữ yên lặng",
+     "Mặc kệ bà",
+     "Nô đùa ầm ĩ"
+    ],
+    "dung": 0,
+    "giai": "Em quan tâm, chăm sóc bà bằng những việc làm phù hợp."
+   },
+   {
+    "loai": "dungsai",
+    "bai": "Bài 4 · tr.16",
+    "hinh": "yt_ung",
+    "hoi": "Ủng hộ quần áo, sách vở cho bạn có hoàn cảnh khó khăn là thể hiện tình yêu thương.",
+    "dung": true,
+    "giai": "Đúng rồi! Lá lành đùm lá rách, giúp đỡ bạn có hoàn cảnh khó khăn."
+   },
+   {
+    "loai": "chonhinh",
+    "bai": "Bài 4 · tr.20",
+    "hoi": "Bạn nào đang giúp đỡ người khác?",
+    "hinhs": [
+     "yt_xelan",
+     "yt_nang"
+    ],
+    "dung": 0,
+    "giai": "Bạn đẩy xe lăn giúp bạn là thể hiện tình yêu thương. Hỏi han bạn đau chân cũng là việc làm đáng khen."
+   },
+   {
+    "loai": "chon",
+    "bai": "Bài 4 · tr.19",
+    "hinh": "yt_thiep",
+    "hoi": "Ngày 20 tháng 10, em có thể làm gì tặng bà, mẹ, cô giáo?",
+    "chon": [
+     "Làm thiệp chúc mừng",
+     "Đòi quà",
+     "Không làm gì"
+    ],
+    "dung": 0,
+    "giai": "Em làm thiệp tặng người phụ nữ em yêu quý nhân ngày Phụ nữ Việt Nam 20-10."
+   }
+  ]
+ },
+ {
+  "ma": "ck1",
+  "ten": "Trường Thân Thiện",
+  "phan": "Cuối học kì 1",
+  "chude": "Chủ đề 3. Truyền thống trường em · 4. An toàn cho em · 5. Em quý trọng bản thân (Bài 5–12, tuần 9–18)",
+  "mau": "#3a86ff",
+  "mau2": "#a9c8ff",
+  "bieu": "🏫",
+  "cau": [
+   {
+    "loai": "keotha",
+    "bai": "Bài 5 · tr.23",
+    "hoi": "Đâu là biểu hiện thân thiện với bạn?",
+    "nhom": [
+     "😊 Thân thiện",
+     "☹️ Chưa thân thiện"
+    ],
+    "the": [
+     {
+      "hinh": "tt1",
+      "ten": "Cùng bạn đọc sách",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "tt2",
+      "ten": "Cùng bạn chơi thể thao",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "tt3",
+      "ten": "Trêu bạn",
+      "vao": [
+       1
+      ]
+     },
+     {
+      "hinh": "tt4",
+      "ten": "Hỏi thăm khi bạn ốm",
+      "vao": [
+       0
+      ]
+     }
+    ],
+    "giai": "Cùng bạn đọc sách, chơi thể thao, hỏi thăm khi bạn ốm là thân thiện. Trêu bạn là không nên."
+   },
+   {
+    "loai": "chon",
+    "bai": "Bài 5 · tr.24",
+    "hinh": "tt_nga",
+    "hoi": "Em thấy bạn bị ngã đau. Em sẽ làm gì?",
+    "chon": [
+     "Bỏ đi chỗ khác",
+     "Đỡ bạn dậy, hỏi han và nhặt sách giúp bạn",
+     "Cười bạn"
+    ],
+    "dung": 1,
+    "giai": "Em thể hiện sự thân thiện với bạn hằng ngày."
+   },
+   {
+    "loai": "noi",
+    "bai": "Bài 6 · tr.26",
+    "hoi": "Nối mỗi việc làm với điều Bác Hồ dạy.",
+    "trai": [
+     {
+      "hinh": "bh1"
+     },
+     {
+      "hinh": "bh2"
+     },
+     {
+      "hinh": "bh4"
+     },
+     {
+      "hinh": "bh5"
+     }
+    ],
+    "phai": [
+     "Yêu Tổ quốc, yêu đồng bào",
+     "Học tập tốt, lao động tốt",
+     "Giữ gìn vệ sinh thật tốt",
+     "Khiêm tốn, thật thà, dũng cảm"
+    ],
+    "giai": "Nhặt giúp quả rơi: yêu đồng bào. Học bài, lau bàn: học tập tốt, lao động tốt. Rửa tay: giữ vệ sinh. Nhận lỗi làm vỡ cốc: thật thà, dũng cảm."
+   },
+   {
+    "loai": "chon",
+    "bai": "Bài 6 · tr.27",
+    "hinh": "bh_tien",
+    "hoi": "Nhặt được tiền ai đánh rơi, em sẽ làm gì?",
+    "chon": [
+     "Tìm người đánh mất hoặc đưa cô giáo để trả lại",
+     "Giữ lại tiêu",
+     "Vứt đi"
+    ],
+    "dung": 0,
+    "giai": "Khiêm tốn, thật thà, dũng cảm — em làm theo Năm điều Bác Hồ dạy."
+   },
+   {
+    "loai": "dungsai",
+    "bai": "Bài 6 · tr.27",
+    "hinh": "bh_mat",
+    "hoi": "«Trời lạnh lắm, con không rửa mặt đâu ạ!» — bạn làm vậy là giữ vệ sinh thật tốt.",
+    "dung": false,
+    "giai": "Sai rồi! Dù trời lạnh em vẫn rửa mặt để giữ gìn vệ sinh thật tốt."
+   },
+   {
+    "loai": "chon",
+    "bai": "Bài 7 · tr.30",
+    "hinh": "tc_chao",
+    "hoi": "Gặp cô giáo trên đường, em sẽ làm gì?",
+    "chon": [
+     "Trốn sau bạn",
+     "Lờ đi",
+     "Lễ phép chào cô"
+    ],
+    "dung": 2,
+    "giai": "Em kính yêu thầy cô, lễ phép chào hỏi khi gặp thầy cô."
+   },
+   {
+    "loai": "chon",
+    "bai": "Bài 7 · tr.30",
+    "hinh": "tc_sach",
+    "hoi": "Cô giáo đang bê chồng sách nặng. Em sẽ làm gì?",
+    "chon": [
+     "Xin phép giúp cô bê sách",
+     "Đứng nhìn",
+     "Chạy đi chơi"
+    ],
+    "dung": 0,
+    "giai": "Thực hiện những việc làm thể hiện lòng kính yêu thầy cô."
+   },
+   {
+    "loai": "keotha",
+    "bai": "Bài 8 · tr.33",
+    "hoi": "Trò chơi nào an toàn, trò chơi nào không an toàn?",
+    "nhom": [
+     "😊 An toàn",
+     "☹️ Không an toàn"
+    ],
+    "the": [
+     {
+      "hinh": "vc1",
+      "ten": "Đá bóng ở sân",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "vc2",
+      "ten": "Trèo cây",
+      "vao": [
+       1
+      ]
+     },
+     {
+      "hinh": "vc3",
+      "ten": "Nhảy dây",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "vc4",
+      "ten": "Xô đẩy bạn",
+      "vao": [
+       1
+      ]
+     },
+     {
+      "hinh": "vc5",
+      "ten": "Kéo co",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "vc6",
+      "ten": "Trèo qua cửa sổ",
+      "vao": [
+       1
+      ]
+     }
+    ],
+    "giai": "Không tham gia các trò chơi nguy hiểm hằng ngày."
+   },
+   {
+    "loai": "chonhinh",
+    "bai": "Bài 8 · tr.35",
+    "hoi": "Trò chơi nào em không nên tham gia?",
+    "hinhs": [
+     "vc_cho",
+     "vc1"
+    ],
+    "dung": 0,
+    "giai": "Trêu chó dễ bị chó cắn, rất nguy hiểm."
+   },
+   {
+    "loai": "chonhinh",
+    "bai": "Bài 9 · tr.37",
+    "hoi": "Đâu là hành động bắt nạt?",
+    "hinhs": [
+     "tt1",
+     "bn4",
+     "vc5"
+    ],
+    "dung": 1,
+    "giai": "Giật đồ của bạn là bắt nạt. Em cư xử thân thiện với bạn bè."
+   },
+   {
+    "loai": "chon",
+    "bai": "Bài 9 · tr.38",
+    "hinh": "bn_hop",
+    "hoi": "Bạn lớn hơn đòi: «Đưa hộp bút đây!». Em sẽ làm gì?",
+    "chon": [
+     "Im lặng đưa hộp bút",
+     "Nói «Dừng lại!» và mách thầy cô",
+     "Đánh nhau với bạn"
+    ],
+    "dung": 1,
+    "giai": "Khi bị bắt nạt, em nói «Dừng lại!», mách thầy cô hoặc kêu người lớn giúp."
+   },
+   {
+    "loai": "dungsai",
+    "bai": "Bài 10 · tr.40",
+    "hinh": "dd_soi",
+    "hoi": "Em tự rót nước sôi từ ấm vào phích là an toàn.",
+    "dung": false,
+    "giai": "Sai rồi! Nước sôi dễ gây bỏng. Em nhờ người lớn giúp."
+   },
+   {
+    "loai": "chonhinh",
+    "bai": "Bài 10 · tr.41",
+    "hoi": "Bạn nào đang dùng đồ dùng KHÔNG an toàn?",
+    "hinhs": [
+     "dd_tuoi",
+     "dd_keo",
+     "dd_quet"
+    ],
+    "dung": 1,
+    "giai": "Chĩa kéo vào bạn rất nguy hiểm. Tưới cây, quét nhà là dùng đồ dùng phù hợp."
+   },
+   {
+    "loai": "chon",
+    "bai": "Bài 11 · tr.44",
+    "hinh": "cd_trang",
+    "hoi": "Bạn buồn vì nghĩ: «Da mình không trắng, xấu quá!». Em sẽ nói gì?",
+    "chon": [
+     "Không nói gì",
+     "Bạn có nụ cười rất xinh, bạn rất đáng yêu!",
+     "Ừ, bạn xấu thật"
+    ],
+    "dung": 1,
+    "giai": "Em nói lời động viên giúp bạn tự tin về vẻ ngoài của mình."
+   },
+   {
+    "loai": "dungsai",
+    "bai": "Bài 12 · tr.47",
+    "hinh": "vs_goi",
+    "hoi": "Em cần giữ vệ sinh cá nhân sạch sẽ hằng ngày.",
+    "dung": true,
+    "giai": "Đúng rồi! Rửa mặt, đánh răng, rửa tay, tắm gội giúp em sạch sẽ, khoẻ mạnh."
+   },
+   {
+    "loai": "keotha",
+    "bai": "Bài 12 · tr.46",
+    "hoi": "Việc nào giúp em giữ vệ sinh cá nhân?",
+    "nhom": [
+     "😊 Nên làm",
+     "☹️ Không nên"
+    ],
+    "the": [
+     {
+      "hinh": "vs_mat",
+      "ten": "Rửa mặt",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "vs_rang",
+      "ten": "Đánh răng",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "vs_tay",
+      "ten": "Rửa tay",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "vs_goi",
+      "ten": "Tắm gội",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "bh_mat",
+      "ten": "Không rửa mặt vì trời lạnh",
+      "vao": [
+       1
+      ]
+     }
+    ],
+    "giai": "Rửa mặt, đánh răng, rửa tay, tắm gội giúp em sạch sẽ, khoẻ mạnh."
+   }
+  ]
+ },
+ {
+  "ma": "gk2",
+  "ten": "Vui Đón Xuân",
+  "phan": "Giữa học kì 2",
+  "chude": "Chủ đề 5. Em quý trọng bản thân · 6. Vui đón mùa xuân · 7. Tham gia hoạt động cộng đồng (Bài 13–17, tuần 19–26)",
+  "mau": "#e5383b",
+  "mau2": "#ffb3b5",
+  "bieu": "🌸",
+  "cau": [
+   {
+    "loai": "keotha",
+    "bai": "Bài 13 · tr.48–49",
+    "hoi": "Việc nào là ăn uống hợp lí, việc nào chưa hợp lí?",
+    "nhom": [
+     "😊 Hợp lí",
+     "☹️ Chưa hợp lí"
+    ],
+    "the": [
+     {
+      "hinh": "an_bua",
+      "ten": "Ăn đúng bữa",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "an_thit",
+      "ten": "Chỉ thích ăn thịt",
+      "vao": [
+       1
+      ]
+     },
+     {
+      "hinh": "an_nuoc",
+      "ten": "Uống nước đun sôi",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "an_no",
+      "ten": "Không ăn quá no",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "an_du",
+      "ten": "Ăn đủ chất",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "an_ngot",
+      "ten": "Chỉ thích uống nước ngọt",
+      "vao": [
+       1
+      ]
+     }
+    ],
+    "giai": "Rèn luyện thói quen ăn uống hợp lí, vệ sinh an toàn."
+   },
+   {
+    "loai": "dungsai",
+    "bai": "Bài 13 · tr.49",
+    "hinh": "an_ngot",
+    "hoi": "Chỉ thích uống nước ngọt là thói quen ăn uống tốt.",
+    "dung": false,
+    "giai": "Sai rồi! Em nên uống nước đã đun sôi, ăn đủ chất."
+   },
+   {
+    "loai": "chon",
+    "bai": "Bài 13 · tr.49",
+    "hinh": "an_du",
+    "hoi": "Bữa ăn thế nào là hợp lí?",
+    "chon": [
+     "Chỉ ăn bánh kẹo",
+     "Chỉ ăn thịt",
+     "Ăn đủ chất: cơm, thịt, cá, trứng, rau, quả"
+    ],
+    "dung": 2,
+    "giai": "Cùng bố mẹ lựa chọn thực phẩm tốt cho bữa ăn hằng ngày."
+   },
+   {
+    "loai": "noi",
+    "bai": "Bài 14 · tr.51",
+    "hoi": "Nối mỗi hoạt động với trang phục phù hợp.",
+    "trai": [
+     {
+      "hinh": "tr1"
+     },
+     {
+      "hinh": "tr2"
+     },
+     {
+      "hinh": "tr4"
+     },
+     {
+      "hinh": "tr5"
+     }
+    ],
+    "phai": [
+     "Áo cộc, quần sooc — đi học mùa hè",
+     "Quần áo thể thao — chơi đá bóng",
+     "Áo ấm, mũ len — đi học mùa đông",
+     "Quần áo gọn gàng — làm việc nhà"
+    ],
+    "giai": "Em biết lựa chọn và sử dụng trang phục phù hợp."
+   },
+   {
+    "loai": "chonhinh",
+    "bai": "Bài 14 · tr.52",
+    "hoi": "Đi học vào mùa đông, em chọn bộ trang phục nào?",
+    "hinhs": [
+     "td_he",
+     "td_dong",
+     "td_tt"
+    ],
+    "dung": 1,
+    "giai": "Mùa đông lạnh, em mặc áo ấm, đội mũ len, quàng khăn."
+   },
+   {
+    "loai": "chonhinh",
+    "bai": "Bài 15 · tr.55",
+    "hoi": "Em thích căn phòng nào?",
+    "hinhs": [
+     "nha_bua",
+     "nha_gon"
+    ],
+    "dung": 1,
+    "giai": "Căn phòng gọn gàng, ngăn nắp nhìn sạch đẹp. Em cùng gia đình dọn dẹp nhà cửa để đón Tết."
+   },
+   {
+    "loai": "keotha",
+    "bai": "Bài 15 · tr.55–56",
+    "hoi": "Việc nào nên làm để nhà cửa luôn gọn gàng?",
+    "nhom": [
+     "😊 Nên làm",
+     "☹️ Không nên"
+    ],
+    "the": [
+     {
+      "hinh": "nha_khan",
+      "ten": "Treo khăn ngay ngắn",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "nha_dep",
+      "ten": "Vứt dép lung tung",
+      "vao": [
+       1
+      ]
+     },
+     {
+      "hinh": "nha3",
+      "ten": "Gấp quần áo",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "nha4",
+      "ten": "Cất đồ chơi vào hộp",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "nha5",
+      "ten": "Bày bừa khi xem ti vi",
+      "vao": [
+       1
+      ]
+     },
+     {
+      "hinh": "nha6",
+      "ten": "Bàn học gọn gàng",
+      "vao": [
+       0
+      ]
+     }
+    ],
+    "giai": "Em biết những việc nên làm để nhà cửa gọn gàng, ngăn nắp."
+   },
+   {
+    "loai": "chon",
+    "bai": "Bài 16 · tr.59",
+    "hinh": "qua1",
+    "hoi": "Khi tặng quà Tết cho em, người thân mong muốn điều gì?",
+    "chon": [
+     "Em đòi thêm quà",
+     "Em học giỏi, ngoan ngoãn và đáng yêu",
+     "Em khoe với bạn"
+    ],
+    "dung": 1,
+    "giai": "Người thân chúc em năm mới học giỏi và ngoan."
+   },
+   {
+    "loai": "keotha",
+    "bai": "Bài 16 · tr.60",
+    "hoi": "Cách ứng xử nào phù hợp khi nhận quà?",
+    "nhom": [
+     "😊 Phù hợp",
+     "☹️ Chưa phù hợp"
+    ],
+    "the": [
+     {
+      "hinh": "lq_1",
+      "ten": "Hai tay nhận, cảm ơn",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "lq_2",
+      "ten": "Chê món quà",
+      "vao": [
+       1
+      ]
+     },
+     {
+      "hinh": "lq_3",
+      "ten": "Xin phép mẹ trước khi nhận",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "lq_4",
+      "ten": "Một tay giật lấy quà",
+      "vao": [
+       1
+      ]
+     }
+    ],
+    "giai": "Nhận quà bằng hai tay và nói lời cảm ơn. Không chê quà."
+   },
+   {
+    "loai": "dungsai",
+    "bai": "Bài 16 · tr.60",
+    "hinh": "lq_2",
+    "hoi": "«Cháu không thích áo này!» — nói vậy khi nhận quà là lịch sự.",
+    "dung": false,
+    "giai": "Sai rồi! Dù quà thế nào, em cũng vui vẻ cảm ơn người tặng."
+   },
+   {
+    "loai": "chon",
+    "bai": "Bài 16 · tr.62",
+    "hinh": "qua_tien",
+    "hoi": "Em có thể dùng tiền mừng tuổi vào việc gì có ích?",
+    "chon": [
+     "Mua thật nhiều kẹo",
+     "Mua sách tặng bạn có hoàn cảnh khó khăn",
+     "Vứt lung tung"
+    ],
+    "dung": 1,
+    "giai": "Em chia sẻ dự định sử dụng quà và tiền mừng tuổi hợp lí."
+   },
+   {
+    "loai": "keotha",
+    "bai": "Bài 17 · tr.64",
+    "hoi": "Việc làm nào thể hiện quan hệ tốt với hàng xóm?",
+    "nhom": [
+     "😊 Nên làm",
+     "☹️ Không nên"
+    ],
+    "the": [
+     {
+      "hinh": "hx1",
+      "ten": "Chào hỏi lễ phép",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "hx2",
+      "ten": "Giúp đỡ hàng xóm",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "hx3",
+      "ten": "Thăm hỏi hàng xóm",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "hx4",
+      "ten": "Trêu vật nuôi nhà hàng xóm",
+      "vao": [
+       1
+      ]
+     },
+     {
+      "hinh": "hx5",
+      "ten": "Chơi thân thiện với bạn hàng xóm",
+      "vao": [
+       0
+      ]
+     }
+    ],
+    "giai": "Em ứng xử thân thiện, kính trọng với những người hàng xóm."
+   },
+   {
+    "loai": "chon",
+    "bai": "Bài 17 · tr.66",
+    "hinh": "hx_bac",
+    "hoi": "Bác Hùng mới chuyển đến gần nhà. Em sẽ làm gì?",
+    "chon": [
+     "Lễ phép chào bác",
+     "Trốn vào nhà",
+     "Không chào"
+    ],
+    "dung": 0,
+    "giai": "Em chào hỏi lễ phép, thân thiện với hàng xóm mới."
+   }
+  ]
+ },
+ {
+  "ma": "ck2",
+  "ten": "Quê Hương Xanh",
+  "phan": "Cuối học kì 2",
+  "chude": "Chủ đề 7. Tham gia hoạt động cộng đồng · 8. Quê hương tươi đẹp · 9. Em bảo vệ môi trường (Bài 18–21, tuần 27–35)",
+  "mau": "#2a9d8f",
+  "mau2": "#a8e6dc",
+  "bieu": "🌳",
+  "cau": [
+   {
+    "loai": "keotha",
+    "bai": "Bài 18 · tr.67–68",
+    "hoi": "Đâu là hoạt động xã hội em có thể tham gia?",
+    "nhom": [
+     "😊 Nên tham gia",
+     "☹️ Không nên"
+    ],
+    "the": [
+     {
+      "hinh": "xh1",
+      "ten": "Dành tiền mừng tuổi tặng bạn khó khăn",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "xh2",
+      "ten": "Nhặt rác ở nơi công cộng",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "xh3",
+      "ten": "Tặng sách vở cho bạn",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "xh4",
+      "ten": "Gom quần áo tặng vùng lũ",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "bv_khac",
+      "ten": "Khắc hình lên cây",
+      "vao": [
+       1
+      ]
+     }
+    ],
+    "giai": "Em biết những hoạt động xã hội có thể tham gia: tuổi nhỏ làm việc nhỏ."
+   },
+   {
+    "loai": "dungsai",
+    "bai": "Bài 18 · tr.68",
+    "hinh": "xh_giay",
+    "hoi": "Thu gom giấy vụn, vỏ hộp là một kế hoạch nhỏ có ích.",
+    "dung": true,
+    "giai": "Đúng rồi! Em tham gia làm kế hoạch nhỏ ở lớp: thu gom giấy vụn, vỏ hộp."
+   },
+   {
+    "loai": "chon",
+    "bai": "Bài 18 · tr.69",
+    "hinh": "xh_lut",
+    "hoi": "Các bạn vùng bị lũ lụt gặp nhiều khó khăn. Em có thể làm gì?",
+    "chon": [
+     "Chê các bạn",
+     "Không quan tâm",
+     "Góp sách vở, quần áo ủng hộ các bạn"
+    ],
+    "dung": 2,
+    "giai": "Em giúp đỡ bạn có hoàn cảnh khó khăn bằng việc làm phù hợp."
+   },
+   {
+    "loai": "noi",
+    "bai": "Bài 19 · tr.72",
+    "hoi": "Nối mỗi bức tranh với cảnh đẹp thiên nhiên.",
+    "trai": [
+     {
+      "hinh": "qh_vinh"
+     },
+     {
+      "hinh": "qh_bien"
+     },
+     {
+      "hinh": "qh_nui"
+     },
+     {
+      "hinh": "qh_ruong"
+     }
+    ],
+    "phai": [
+     "Vịnh có hòn đá giữa biển",
+     "Bãi biển cát vàng",
+     "Núi non hùng vĩ",
+     "Ruộng bậc thang"
+    ],
+    "giai": "Quê hương có nhiều cảnh đẹp. Em biết giới thiệu cảnh đẹp quê hương."
+   },
+   {
+    "loai": "chon",
+    "bai": "Bài 19 · tr.71",
+    "hinh": "qh_cay",
+    "hoi": "Các bạn đang tham gia hoạt động gì?",
+    "chon": [
+     "Hái hoa",
+     "Chăm sóc cây: tưới cây, nhổ cỏ",
+     "Bẻ cành cây"
+    ],
+    "dung": 1,
+    "giai": "Tích cực tham gia chăm sóc cây trong trường: tưới cây, nhổ cỏ."
+   },
+   {
+    "loai": "chonhinh",
+    "bai": "Bài 20 · tr.78",
+    "hoi": "Bạn nào đang làm hại cây?",
+    "hinhs": [
+     "bv_tuoi2",
+     "bv_khac",
+     "bv_trong"
+    ],
+    "dung": 1,
+    "giai": "Khắc hình lên cây làm cây bị thương. Em khuyên bạn bảo vệ cây xanh."
+   },
+   {
+    "loai": "chon",
+    "bai": "Bài 20 · tr.78",
+    "hinh": "bv_heo",
+    "hoi": "Em thấy cây đang bị héo. Em sẽ làm gì?",
+    "chon": [
+     "Tưới nước cho cây",
+     "Bẻ cành cây",
+     "Mặc kệ"
+    ],
+    "dung": 0,
+    "giai": "Em tham gia các hoạt động bảo vệ cảnh quan thiên nhiên."
+   },
+   {
+    "loai": "keotha",
+    "bai": "Bài 20 · tr.76–79",
+    "hoi": "Việc nào bảo vệ cảnh quan thiên nhiên?",
+    "nhom": [
+     "😊 Bảo vệ",
+     "☹️ Làm hại"
+    ],
+    "the": [
+     {
+      "hinh": "bv_trong",
+      "ten": "Trồng cây",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "bv_tuoi",
+      "ten": "Tưới cây",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "bv_khac",
+      "ten": "Khắc lên cây",
+      "vao": [
+       1
+      ]
+     },
+     {
+      "hinh": "bv_rao",
+      "ten": "Làm hàng rào bảo vệ cây non",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "mt_co",
+      "ten": "Giẫm lên cỏ",
+      "vao": [
+       1
+      ]
+     }
+    ],
+    "giai": "Em thực hiện việc làm để bảo vệ cảnh quan thiên nhiên."
+   },
+   {
+    "loai": "chonhinh",
+    "bai": "Bài 21 · tr.81",
+    "hoi": "Nơi nào chưa sạch, đẹp?",
+    "hinhs": [
+     "mt_ho",
+     "mt_rac",
+     "mt_dong"
+    ],
+    "dung": 1,
+    "giai": "Vứt rác bừa bãi làm môi trường bẩn, có mùi hôi, hại sức khoẻ."
+   },
+   {
+    "loai": "dungsai",
+    "bai": "Bài 21 · tr.83",
+    "hinh": "mt_co",
+    "hoi": "Chạy vào bãi cỏ có biển «Cấm giẫm lên cỏ» là đúng.",
+    "dung": false,
+    "giai": "Sai rồi! Em không giẫm lên cỏ, cùng giữ gìn môi trường sạch, đẹp."
+   },
+   {
+    "loai": "chon",
+    "bai": "Bài 21 · tr.85",
+    "hinh": "mt_ghe",
+    "hoi": "Bạn ăn quà xong vứt vỏ xuống đất. Em sẽ làm gì?",
+    "chon": [
+     "Không nói gì",
+     "Nhắc bạn nhặt rác bỏ vào thùng rác",
+     "Vứt rác theo bạn"
+    ],
+    "dung": 1,
+    "giai": "Em nhắc bạn bỏ rác đúng nơi quy định để giữ môi trường sạch, đẹp."
+   },
+   {
+    "loai": "dungsai",
+    "bai": "Bài 21 · tr.85",
+    "hinh": "mt_tui",
+    "hoi": "Chúng mình cần hạn chế sử dụng túi ni lông để bảo vệ môi trường.",
+    "dung": true,
+    "giai": "Đúng rồi! Em vận động người thân, bạn bè bảo vệ môi trường."
+   },
+   {
+    "loai": "chonhinh",
+    "bai": "Bài 21 · tr.83",
+    "hoi": "Bạn nào đang giữ gìn môi trường sạch, đẹp?",
+    "hinhs": [
+     "mt_co",
+     "mt_quet"
+    ],
+    "dung": 1,
+    "giai": "Quét dọn sân trường là giữ gìn môi trường sạch, đẹp."
+   }
+  ]
+ }
 ];
 
 </script>
