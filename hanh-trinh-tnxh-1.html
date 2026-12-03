@@ -319,222 +319,1439 @@ button{font-family:inherit;cursor:pointer;border:none}
 <script src="tnxh1-giong.js"></script>
 <script src="tnxh1-hinh.js"></script>
 <script>
-const CAU_DOC = ["Chào mừng các bạn đến với Hành trình khám phá Tự nhiên và Xã hội!", "Các bạn được ba sao! Giỏi quá!", "Các bạn được hai sao! Cố lên nữa nhé!", "Các bạn được một sao! Mình cùng ôn lại nhé!", "Mình cùng ôn lại bài nhé!", "Chưa đúng rồi, các bạn thử lại nhé!", "Chào mừng các bạn đến với Đảo Mái Ấm!", "Gia đình bạn Hoa có những ai? A. Ông bà, bố mẹ, Hoa và em trai. B. Chỉ có bố mẹ và Hoa. C. Cô giáo và các bạn.", "Gia đình Hoa có ông bà, bố mẹ, Hoa và em trai.", "Trong gia đình, mọi người yêu thương, chăm sóc lẫn nhau. Đúng hay sai?", "Đúng rồi! Gia đình có ông bà, cha mẹ, anh chị em; mọi người yêu thương, chăm sóc lẫn nhau.", "Nhà ở là nơi sinh sống của mọi người trong gia đình. Đúng hay sai?", "Đúng rồi! Nhà ở là nơi sinh sống của mọi người trong gia đình.", "Xếp đồ dùng vào các phòng cho phù hợp.", "Gối ở phòng ngủ, chảo ở bếp, bàn chải và khăn tắm ở phòng tắm, ghế sô-pha ở phòng khách.", "Mở từng ô và đoán: đây là đồ dùng gì? A. Tủ lạnh. B. Ti vi. C. Giường ngủ.", "Đó là cái tủ lạnh — đồ dùng để giữ thức ăn tươi lâu.", "Căn phòng nào gọn gàng hơn? Các bạn chọn tranh A, B.", "Phòng thứ hai gọn gàng hơn. Cần giữ vệ sinh và sắp xếp đồ dùng gọn gàng.", "Đồ dùng nào sắc nhọn, có thể gây nguy hiểm? A. Con dao. B. Cái gối. C. Quyển sách.", "Dao là đồ dùng sắc nhọn. Các bạn hãy cẩn thận với đồ dùng sắc nhọn nhé!", "Cách cắm phích điện nào đúng? Các bạn chọn tranh A, B, C.", "Hình thứ ba đúng: lau khô tay rồi cầm vào phần nhựa của phích cắm.", "Em của Hoa bị bỏng. Cần làm gì? A. Để vết bỏng dưới vòi nước mát và báo ngay cho người lớn. B. Lấy tay xoa thật mạnh vào chỗ bỏng. C. Giấu đi, không nói với ai.", "Cần để vết bỏng dưới vòi nước mát và gọi ngay cho người lớn giúp đỡ.", "Bạn trai trong hình đang làm việc an toàn. Đúng hay sai?", "Sai rồi! Chọc vật vào ổ điện rất nguy hiểm. Nhớ sử dụng đồ dùng an toàn và đúng cách.", "Bạn gái cho bạn mượn bút là biết giúp đỡ bạn bè. Đúng hay sai?", "Đúng rồi! Ở lớp, các bạn biết giúp đỡ nhau.", "Nối mỗi người trong trường với công việc của họ.", "Cô giáo dạy học, nhân viên y tế chăm sóc sức khoẻ, cô thư viện cho mượn sách, bác bảo vệ trông coi cổng trường.", "Đâu là thư viện của trường? Các bạn chọn tranh A, B, C.", "Thư viện có nhiều giá sách để các bạn mượn sách đọc.", "Trò chơi nào an toàn, trò chơi nào không an toàn?", "Nhảy dây, ô ăn quan, cướp cờ là trò chơi an toàn. Trèo cây, trượt tay vịn cầu thang rất nguy hiểm.", "Các bạn úp cốc xuống để giữ vệ sinh. Đúng hay sai?", "Đúng rồi! Cùng giữ cho trường, lớp luôn sạch đẹp.", "Vẽ lên tường lớp học là việc nên làm. Đúng hay sai?", "Sai rồi! Bạn đừng vẽ lên tường. Cùng giữ cho trường, lớp luôn sạch đẹp.", "Các bạn trong hình đang làm gì? A. Té nước, nghịch nước — không nên. B. Rửa tay đúng cách — nên làm. C. Tưới cây giúp trường.", "Các bạn đang nghịch nước, dễ trơn ngã và lãng phí nước. Không nên làm như vậy.", "Chào mừng các bạn đến với Đảo Xóm Làng!", "Bức tranh Minh về thăm quê có những gì? A. Trạm y tế, bưu điện, chợ, cánh đồng. B. Siêu thị, rạp chiếu phim, toà nhà cao. C. Biển, tàu thuỷ, hòn đảo.", "Quê của Minh có trạm y tế, bưu điện, chợ, cánh đồng lúa, trường học.", "Cảnh nào trong tranh làng quê, cảnh nào trong tranh thành phố?", "Mỗi nơi sống có những quang cảnh khác nhau. Yêu quý, gắn bó với nơi mình sống nhé!", "Nối mỗi người với công việc của họ.", "Bác sĩ khám bệnh, chú lính cứu hoả chữa cháy, đầu bếp nấu ăn, chú cảnh sát điều khiển giao thông.", "Xếp các tranh theo đúng thứ tự: từ cây lúa đến bát cơm.", "Nhờ bác nông dân trồng lúa mà chúng ta có gạo để ăn. Công việc nào cũng có ích.", "Bất kì công việc nào đem lại lợi ích cho xã hội đều đáng quý. Đúng hay sai?", "Đúng rồi! Bất kì công việc nào đem lại lợi ích cho xã hội đều đáng quý.", "Tết âm lịch còn được gọi là gì? A. Tết Nguyên đán hay Tết cổ truyền. B. Tết Trung thu. C. Ngày khai giảng.", "Tết âm lịch còn gọi là Tết Nguyên đán hay Tết cổ truyền.", "Mở từng ô và đoán: gia đình Hoa đang làm gì để chuẩn bị Tết? A. Gói bánh chưng. B. Trồng cây. C. Đi học.", "Cả nhà đang gói bánh chưng đón Tết.", "Hai bức tranh nói về ngày tết nào dành cho thiếu nhi? A. Tết Trung thu. B. Tết Nguyên đán. C. Ngày Nhà giáo.", "Tết Trung thu là ngày tết dành cho thiếu nhi: rước đèn, phá cỗ dưới trăng.", "Nối mỗi đèn tín hiệu với ý nghĩa của nó.", "Đèn xanh: được đi. Đèn vàng: giảm tốc độ. Đèn đỏ: dừng lại.", "Nối mỗi biển báo với tên của nó.", "Nhớ tuân thủ đèn tín hiệu và biển báo giao thông.", "Biển nào cảnh báo phía trước có trẻ em? Các bạn chọn tranh A, B, C.", "Biển có hình hai bạn nhỏ là biển cảnh báo phía trước có trẻ em.", "Các bạn trong hình đang làm gì? Có an toàn không? A. Lội qua dòng nước — không an toàn. B. Đi trên vỉa hè — an toàn. C. Qua đường ở vạch kẻ — an toàn.", "Lội qua dòng nước rất nguy hiểm, dễ bị ngã, bị nước cuốn.", "Đi bộ trên vỉa hè; sang đường nơi có vạch dành cho người đi bộ. Đúng hay sai?", "Đúng rồi! Đi bộ trên vỉa hè hoặc sát mép đường bên phải. Sang đường nơi có vạch dành cho người đi bộ.", "Ngồi sau xe máy, em cần cài mũ bảo hiểm cẩn thận. Đúng hay sai?", "Đúng rồi! Con nhớ cài mũ cẩn thận nhé!", "Xếp các bức tranh vào đúng nội dung.", "Tranh nhà và cánh đồng: quang cảnh. Tranh qua đường: giao thông. Tranh nhổ khoai: công việc. Tranh hoa đào, dưa hấu: lễ hội Tết.", "Chào mừng các bạn đến với Đảo Xanh Tươi!", "Gắn tên các bộ phận của cây vào đúng chữ a, b, c, d, e.", "a là hoa, b là lá, c là quả, d là thân, e là rễ.", "Cây thường có các bộ phận: rễ, thân, lá, hoa và quả. Đúng hay sai?", "Đúng rồi! Có nhiều loại cây. Cây thường có rễ, thân, lá, hoa và quả.", "Xếp các cây vào đúng nhóm.", "Cây được trồng để cho bóng mát, làm cảnh, làm thức ăn, lấy gỗ…", "Cây cần gì để lớn lên? A. Nước, không khí, ánh sáng và chất dinh dưỡng. B. Chỉ cần bóng tối. C. Không cần gì cả.", "Cây cần nước, không khí, ánh sáng và chất dinh dưỡng để lớn lên.", "Hạt gieo xuống đất rồi nảy mầm. Xếp đúng thứ tự mọc.", "Sau khi hạt được gieo xuống đất, rễ sẽ mọc trước, rồi đến thân và lá.", "Việc làm nào nên, việc làm nào không nên với cây?", "Cây cần được chăm sóc và bảo vệ: tưới nước, nhổ cỏ, vun đất, bắt sâu…", "Bạn nào đang chăm sóc cây đúng cách? Các bạn chọn tranh A, B, C.", "Bạn đang vun gốc cây là chăm sóc cây. Bẻ cành, đốt lửa dưới gốc cây là không nên.", "Cây xương rồng có gai, em có thể sờ tay thoải mái. Đúng hay sai?", "Sai rồi! Hãy cẩn thận khi tiếp xúc với các cây có độc và có gai.", "Phần lớn các con vật đều có những bộ phận nào? A. Đầu, thân và cơ quan di chuyển. B. Rễ, thân và lá. C. Hoa và quả.", "Phần lớn các con vật đều có đầu, thân và cơ quan di chuyển.", "Con vật di chuyển bằng cách nào? Hãy nối.", "Con ong bay, con ếch nhảy, con cá bơi.", "Đố bạn: Con gì tám cẳng hai càng? Mở ô để kiểm tra. A. Con cua. B. Con cá. C. Con gà.", "Đó là con cua: tám cẳng, hai càng.", "Con vật nào có ích, con vật nào gây hại cho con người?", "Các con vật có nhiều lợi ích như làm thức ăn, lấy sức kéo… nhưng một số con vật gây hại cho con người.", "Chúng ta ngủ màn để không bị muỗi đốt. Đúng hay sai?", "Đúng rồi! Muỗi gây hại cho con người, cần ngủ màn.", "Việc làm nào KHÔNG nên làm với vật nuôi? Các bạn chọn tranh A, B, C.", "Không nên trêu chó, dễ bị cắn. Đưa mèo đi khám, rửa chuồng là chăm sóc vật nuôi.", "Khi bị chó, mèo cắn, em cần làm gì? A. Rửa vết thương, báo người lớn và đi tiêm phòng. B. Không nói với ai. C. Đánh lại con vật.", "Rửa sạch vết thương dưới vòi nước, báo ngay người lớn và đi tiêm phòng.", "Ôm chặt làm mèo đau là cách chơi an toàn với mèo. Đúng hay sai?", "Sai rồi! Làm mèo đau, nó sẽ cào đấy. Hãy cẩn thận, không để con vật cào, cắn.", "Chào mừng các bạn đến với Đảo Bầu Trời!", "Bộ phận nào – làm việc gì? Kéo việc vào đúng chữ.", "Đầu để suy nghĩ, cổ giúp quay đầu, tay để cầm nắm, chân để đi.", "Nối mỗi giác quan với việc nó giúp em làm.", "Năm giác quan: mắt, mũi, lưỡi, tai và da giúp em nhận biết mọi vật xung quanh.", "Em dùng giác quan nào để nhận biết các vật trong hình? A. Tai. B. Mũi. C. Lưỡi.", "Tiếng gà gáy, tiếng trống, tiếng còi xe: em nghe bằng tai.", "Em dùng giác quan nào để nhận biết mùi của các vật này? A. Mắt. B. Mũi. C. Tai.", "Mùi thơm của hoa hồng, xà phòng, nước hoa: em ngửi bằng mũi.", "Việc nào nên, việc nào không nên để bảo vệ mắt và tai?", "Luôn chăm sóc và bảo vệ các giác quan nhé!", "Bạn nào đang bảo vệ da khi trời nắng? Các bạn chọn tranh A, B, C.", "Che ô khi trời nắng giúp bảo vệ da.", "Một ngày, bạn Minh ăn những bữa nào? A. Bữa sáng, bữa trưa và bữa tối. B. Chỉ ăn bữa tối. C. Chỉ ăn bữa sáng.", "Minh ăn ba bữa: bữa sáng, bữa trưa ở trường và bữa tối cùng gia đình.", "Việc nào nên, việc nào không nên khi ăn, uống?", "Ăn, uống đầy đủ, an toàn giúp cơ thể khoẻ mạnh và phòng tránh bệnh tật.", "Em chọn thức ăn nào an toàn? Các bạn chọn tranh A, B, C.", "Bánh mì còn hạn sử dụng là an toàn. Cam bị mốc, ngô có ruồi đậu thì không nên ăn.", "Hoạt động nào là nghỉ ngơi KHÔNG hợp lí? Các bạn chọn tranh A, B, C.", "Xem ti vi đến tối muộn là không hợp lí. Vận động và nghỉ ngơi hợp lí giúp cơ thể khoẻ mạnh.", "Không được cho người khác chạm vào miệng, ngực, giữa hai đùi và mông của mình. Đúng hay sai?", "Đúng rồi! Đó là những vùng riêng tư cần được bảo vệ.", "Hành động nào an toàn, hành động nào không an toàn?", "Bố ôm con, mẹ tắm cho con, bác sĩ khám khi có bố mẹ bên cạnh là an toàn. Người lạ kéo tay, bị bắt nạt, bị đá là không an toàn.", "Khi gặp tình huống không an toàn, em có thể làm gì? A. Gọi điện cho bố mẹ hoặc gọi tổng đài 111. B. Im lặng, không nói với ai. C. Đi theo người lạ.", "Hãy đi cùng bố mẹ, bạn bè; gọi người lớn khi cần giúp đỡ. Có thể gọi tổng đài 111.", "Vào ban đêm, em có thể nhìn thấy gì trên bầu trời? A. Mây, Mặt Trăng và các vì sao. B. Mặt Trời chói chang. C. Cầu vồng.", "Ban ngày nhìn thấy mây và Mặt Trời; ban đêm nhìn thấy mây, Mặt Trăng và các vì sao.", "Hoạt động nào diễn ra vào ban ngày, ban đêm?", "Đi học, vui chơi ngoài trời vào ban ngày. Học bài buổi tối và đi ngủ vào ban đêm.", "Em có thể nhìn thẳng vào Mặt Trời. Đúng hay sai?", "Sai rồi! Không được nhìn trực tiếp vào Mặt Trời. Nhớ đội mũ, nón khi đi dưới trời nắng.", "Hình nào cho biết trời có gió? Các bạn chọn tranh A, B.", "Lá cờ bay phấp phới, chong chóng quay: trời có gió.", "Chọn đồ dùng phù hợp với thời tiết.", "Cần theo dõi dự báo thời tiết để lựa chọn trang phục phù hợp.", "Thời tiết nào chúng ta KHÔNG nên ra ngoài? Các bạn chọn tranh A, B.", "Trời giông bão, mưa to, gió mạnh thì không nên ra ngoài.", "Trú mưa dưới gốc cây to khi có sấm sét là an toàn. Đúng hay sai?", "Sai rồi! Khi có sấm sét, không đứng trú dưới gốc cây to."];
-</script>
-<script>
 // NGÂN HÀNG CÂU HỎI — chỉ lấy từ SGK Tự nhiên và Xã hội 1 (Kết nối tri thức với cuộc sống)
 // Dạng: chon (A/B/C) · chonhinh (chọn tranh) · dungsai (😊/☹️) · keotha (xếp vào nhóm) · noi (nối cặp) · sapxep (xếp thứ tự) · doanhinh (mở ô đoán tranh)
 const DAO = [
- { ma:"gk1", ten:"Đảo Mái Ấm", phan:"Giữa học kì 1", chude:"Chủ đề 1. Gia đình · Chủ đề 2. Trường học (Bài 1–9)", mau:"#ff9f1c", mau2:"#ffbf69", bieu:"🏠",
-  cau:[
-   {loai:"chon", bai:"Bài 1 · tr.6", hinh:"gd_hoa", hoi:"Gia đình bạn Hoa có những ai?",
-    chon:["Ông bà, bố mẹ, Hoa và em trai","Chỉ có bố mẹ và Hoa","Cô giáo và các bạn"], dung:0,
-    giai:"Gia đình Hoa có ông bà, bố mẹ, Hoa và em trai."},
-   {loai:"dungsai", bai:"Bài 1 · tr.9", hinh:"gd_yeuthuong", hoi:"Trong gia đình, mọi người yêu thương, chăm sóc lẫn nhau.", dung:true,
-    giai:"Đúng rồi! Gia đình có ông bà, cha mẹ, anh chị em; mọi người yêu thương, chăm sóc lẫn nhau."},
-   {loai:"dungsai", bai:"Bài 2 · tr.13", hinh:"nha_tranh", hoi:"Nhà ở là nơi sinh sống của mọi người trong gia đình.", dung:true,
-    giai:"Đúng rồi! Nhà ở là nơi sinh sống của mọi người trong gia đình."},
-   {loai:"keotha", bai:"Bài 2 · tr.13", hoi:"Xếp đồ dùng vào các phòng cho phù hợp.",
-    nhom:["Phòng khách","Phòng ngủ","Bếp","Phòng tắm"],
-    the:[{hinh:"do_goi",ten:"Gối",vao:[1]},{hinh:"do_chao",ten:"Chảo",vao:[2]},{hinh:"do_banchai",ten:"Bàn chải đánh răng",vao:[3]},
-         {hinh:"do_amchen",ten:"Bộ ấm chén",vao:[0,2]},{hinh:"do_sofa",ten:"Ghế sô-pha",vao:[0]},{hinh:"do_khan",ten:"Khăn tắm",vao:[3]}],
-    giai:"Gối ở phòng ngủ, chảo ở bếp, bàn chải và khăn tắm ở phòng tắm, ghế sô-pha ở phòng khách."},
-   {loai:"doanhinh", bai:"Bài 5 · tr.22", hinh:"tu_lanh", hoi:"Mở từng ô và đoán: đây là đồ dùng gì?",
-    chon:["Tủ lạnh","Ti vi","Giường ngủ"], dung:0, giai:"Đó là cái tủ lạnh — đồ dùng để giữ thức ăn tươi lâu."},
-   {loai:"chonhinh", bai:"Bài 3 · tr.16", hoi:"Căn phòng nào gọn gàng hơn?", hinhs:["phong_bua","phong_gon"], dung:1,
-    giai:"Phòng thứ hai gọn gàng hơn. Cần giữ vệ sinh và sắp xếp đồ dùng gọn gàng."},
-   {loai:"chon", bai:"Bài 4 · tr.18", hinh:"bep_dao", hoi:"Đồ dùng nào sắc nhọn, có thể gây nguy hiểm?",
-    chon:["Con dao","Cái gối","Quyển sách"], dung:0, giai:"Dao là đồ dùng sắc nhọn. Các bạn hãy cẩn thận với đồ dùng sắc nhọn nhé!"},
-   {loai:"chonhinh", bai:"Bài 4 · tr.20", hoi:"Cách cắm phích điện nào đúng?", hinhs:["phich1","phich2","phich3"], dung:2,
-    giai:"Hình thứ ba đúng: lau khô tay rồi cầm vào phần nhựa của phích cắm."},
-   {loai:"chon", bai:"Bài 4 · tr.20", hinh:"bong", hoi:"Em của Hoa bị bỏng. Cần làm gì?",
-    chon:["Để vết bỏng dưới vòi nước mát và báo ngay cho người lớn","Lấy tay xoa thật mạnh vào chỗ bỏng","Giấu đi, không nói với ai"], dung:0,
-    giai:"Cần để vết bỏng dưới vòi nước mát và gọi ngay cho người lớn giúp đỡ."},
-   {loai:"dungsai", bai:"Bài 4 · tr.21", hinh:"o_dien", hoi:"Bạn trai trong hình đang làm việc an toàn.", dung:false,
-    giai:"Sai rồi! Chọc vật vào ổ điện rất nguy hiểm. Nhớ sử dụng đồ dùng an toàn và đúng cách."},
-   {loai:"dungsai", bai:"Bài 6 · tr.26", hinh:"muon_but", hoi:"Bạn gái cho bạn mượn bút là biết giúp đỡ bạn bè.", dung:true,
-    giai:"Đúng rồi! Ở lớp, các bạn biết giúp đỡ nhau."},
-   {loai:"noi", bai:"Bài 7 · tr.32–33", hoi:"Nối mỗi người trong trường với công việc của họ.",
-    trai:[{hinh:"gv_day"},{hinh:"yte"},{hinh:"thuvien_nv"},{hinh:"baove"}],
-    phai:["Dạy học","Khám, chăm sóc sức khoẻ","Cho mượn sách","Trông coi cổng trường"],
-    giai:"Cô giáo dạy học, nhân viên y tế chăm sóc sức khoẻ, cô thư viện cho mượn sách, bác bảo vệ trông coi cổng trường."},
-   {loai:"chonhinh", bai:"Bài 7 · tr.30", hoi:"Đâu là thư viện của trường?", hinhs:["p_yte","p_thuvien","p_maytinh"], dung:1,
-    giai:"Thư viện có nhiều giá sách để các bạn mượn sách đọc."},
-   {loai:"keotha", bai:"Bài 8 · tr.36–37", hoi:"Trò chơi nào an toàn, trò chơi nào không an toàn?",
-    nhom:["😊 An toàn","☹️ Không an toàn"],
-    the:[{hinh:"nhay_day",ten:"Nhảy dây",vao:[0]},{hinh:"treo_cay",ten:"Trèo cây",vao:[1]},{hinh:"o_an_quan",ten:"Chơi ô ăn quan",vao:[0]},
-         {hinh:"truot_cauthang",ten:"Trượt tay vịn cầu thang",vao:[1]},{hinh:"cuop_co",ten:"Cướp cờ",vao:[0]}],
-    giai:"Nhảy dây, ô ăn quan, cướp cờ là trò chơi an toàn. Trèo cây, trượt tay vịn cầu thang rất nguy hiểm."},
-   {loai:"dungsai", bai:"Bài 8 · tr.38", hinh:"up_coc", hoi:"Các bạn úp cốc xuống để giữ vệ sinh.", dung:true,
-    giai:"Đúng rồi! Cùng giữ cho trường, lớp luôn sạch đẹp."},
-   {loai:"dungsai", bai:"Bài 8 · tr.39", hinh:"ve_tuong", hoi:"Vẽ lên tường lớp học là việc nên làm.", dung:false,
-    giai:"Sai rồi! Bạn đừng vẽ lên tường. Cùng giữ cho trường, lớp luôn sạch đẹp."},
-   {loai:"chon", bai:"Bài 9 · tr.41", hinh:"nghich_nuoc", hoi:"Các bạn trong hình đang làm gì?",
-    chon:["Té nước, nghịch nước — không nên","Rửa tay đúng cách — nên làm","Tưới cây giúp trường"], dung:0,
-    giai:"Các bạn đang nghịch nước, dễ trơn ngã và lãng phí nước. Không nên làm như vậy."}
-  ]},
- { ma:"ck1", ten:"Đảo Xóm Làng", phan:"Cuối học kì 1", chude:"Chủ đề 3. Cộng đồng địa phương (Bài 10–14)", mau:"#2ec4b6", mau2:"#9be7df", bieu:"🏘️",
-  cau:[
-   {loai:"chon", bai:"Bài 10 · tr.42", hinh:"que", hoi:"Bức tranh Minh về thăm quê có những gì?",
-    chon:["Trạm y tế, bưu điện, chợ, cánh đồng","Siêu thị, rạp chiếu phim, toà nhà cao","Biển, tàu thuỷ, hòn đảo"], dung:0,
-    giai:"Quê của Minh có trạm y tế, bưu điện, chợ, cánh đồng lúa, trường học."},
-   {loai:"keotha", bai:"Bài 10 · tr.42–44", hoi:"Cảnh nào trong tranh làng quê, cảnh nào trong tranh thành phố?",
-    nhom:["🌾 Làng quê","🏙️ Thành phố"],
-    the:[{hinh:"q_trau",ten:"Dắt trâu",vao:[0]},{hinh:"tp_xebuyt",ten:"Xe buýt",vao:[1]},{hinh:"q_ruong",ten:"Ruộng lúa",vao:[0]},
-         {hinh:"tp_sieuthi",ten:"Siêu thị, rạp chiếu phim",vao:[1]},{hinh:"tp_toanha",ten:"Toà nhà cao",vao:[1]},{hinh:"q_cho",ten:"Chợ quê",vao:[0]}],
-    giai:"Mỗi nơi sống có những quang cảnh khác nhau. Yêu quý, gắn bó với nơi mình sống nhé!"},
-   {loai:"noi", bai:"Bài 11 · tr.46–47", hoi:"Nối mỗi người với công việc của họ.",
-    trai:[{hinh:"nn_bacsi"},{hinh:"nn_cuuhoa"},{hinh:"nn_daubep"},{hinh:"nn_csgt"}],
-    phai:["Khám bệnh","Chữa cháy","Nấu ăn","Điều khiển giao thông"],
-    giai:"Bác sĩ khám bệnh, chú lính cứu hoả chữa cháy, đầu bếp nấu ăn, chú cảnh sát điều khiển giao thông."},
-   {loai:"sapxep", bai:"Bài 11 · tr.48", hoi:"Xếp các tranh theo đúng thứ tự: từ cây lúa đến bát cơm.",
-    buoc:[{hinh:"ln_cay",ten:"Bác nông dân cấy lúa"},{hinh:"ln_lua",ten:"Thu được lúa, gạo"},{hinh:"ln_an",ten:"Bạn nhỏ ăn cơm"}],
-    giai:"Nhờ bác nông dân trồng lúa mà chúng ta có gạo để ăn. Công việc nào cũng có ích."},
-   {loai:"dungsai", bai:"Bài 11 · tr.49", hinh:"ln_quy", hoi:"Bất kì công việc nào đem lại lợi ích cho xã hội đều đáng quý.", dung:true,
-    giai:"Đúng rồi! Bất kì công việc nào đem lại lợi ích cho xã hội đều đáng quý."},
-   {loai:"chon", bai:"Bài 12 · tr.50", hinh:"tet", hoi:"Tết âm lịch còn được gọi là gì?",
-    chon:["Tết Nguyên đán hay Tết cổ truyền","Tết Trung thu","Ngày khai giảng"], dung:0,
-    giai:"Tết âm lịch còn gọi là Tết Nguyên đán hay Tết cổ truyền."},
-   {loai:"doanhinh", bai:"Bài 12 · tr.51", hinh:"tet_banhchung", hoi:"Mở từng ô và đoán: gia đình Hoa đang làm gì để chuẩn bị Tết?",
-    chon:["Gói bánh chưng","Trồng cây","Đi học"], dung:0, giai:"Cả nhà đang gói bánh chưng đón Tết."},
-   {loai:"chon", bai:"Bài 12 · tr.52", hinh:"trung_thu", hoi:"Hai bức tranh nói về ngày tết nào dành cho thiếu nhi?",
-    chon:["Tết Trung thu","Tết Nguyên đán","Ngày Nhà giáo"], dung:0,
-    giai:"Tết Trung thu là ngày tết dành cho thiếu nhi: rước đèn, phá cỗ dưới trăng."},
-   {loai:"noi", bai:"Bài 13 · tr.55", hoi:"Nối mỗi đèn tín hiệu với ý nghĩa của nó.",
-    trai:[{hinh:"den_xanh"},{hinh:"den_vang"},{hinh:"den_do"}], phai:["Được đi","Giảm tốc độ","Dừng lại"],
-    giai:"Đèn xanh: được đi. Đèn vàng: giảm tốc độ. Đèn đỏ: dừng lại."},
-   {loai:"noi", bai:"Bài 13 · tr.55", hoi:"Nối mỗi biển báo với tên của nó.",
-    trai:[{hinh:"bb_dibo"},{hinh:"bb_camdibo"},{hinh:"bb_nguocchieu"},{hinh:"bb_sangngang"}],
-    phai:["Đường dành cho người đi bộ","Cấm người đi bộ","Cấm đi ngược chiều","Chỉ dẫn người đi bộ sang ngang"],
-    giai:"Nhớ tuân thủ đèn tín hiệu và biển báo giao thông."},
-   {loai:"chonhinh", bai:"Bài 13 · tr.55", hoi:"Biển nào cảnh báo phía trước có trẻ em?", hinhs:["bb_dalo","bb_benpha","bb_treem"], dung:2,
-    giai:"Biển có hình hai bạn nhỏ là biển cảnh báo phía trước có trẻ em."},
-   {loai:"chon", bai:"Bài 13 · tr.55", hinh:"loi_suoi", hoi:"Các bạn trong hình đang làm gì? Có an toàn không?",
-    chon:["Lội qua dòng nước — không an toàn","Đi trên vỉa hè — an toàn","Qua đường ở vạch kẻ — an toàn"], dung:0,
-    giai:"Lội qua dòng nước rất nguy hiểm, dễ bị ngã, bị nước cuốn."},
-   {loai:"dungsai", bai:"Bài 13 · tr.57", hinh:"duong_hs", hoi:"Đi bộ trên vỉa hè; sang đường nơi có vạch dành cho người đi bộ.", dung:true,
-    giai:"Đúng rồi! Đi bộ trên vỉa hè hoặc sát mép đường bên phải. Sang đường nơi có vạch dành cho người đi bộ."},
-   {loai:"dungsai", bai:"Bài 13 · tr.57", hinh:"mu_bh", hoi:"Ngồi sau xe máy, em cần cài mũ bảo hiểm cẩn thận.", dung:true,
-    giai:"Đúng rồi! Con nhớ cài mũ cẩn thận nhé!"},
-   {loai:"keotha", bai:"Bài 14 · tr.58", hoi:"Xếp các bức tranh vào đúng nội dung.",
-    nhom:["Quang cảnh","Giao thông","Công việc","Lễ hội"],
-    the:[{hinh:"st_giaothong",ten:"",vao:[1]},{hinh:"st_lehoi",ten:"",vao:[3]},{hinh:"st_quangcanh",ten:"",vao:[0]},{hinh:"st_congviec",ten:"",vao:[2]}],
-    giai:"Tranh nhà và cánh đồng: quang cảnh. Tranh qua đường: giao thông. Tranh nhổ khoai: công việc. Tranh hoa đào, dưa hấu: lễ hội Tết."}
-  ]},
- { ma:"gk2", ten:"Đảo Xanh Tươi", phan:"Giữa học kì 2", chude:"Chủ đề 4. Thực vật và động vật (Bài 15–19)", mau:"#70b33b", mau2:"#b7e08a", bieu:"🌳",
-  cau:[
-   {loai:"keotha", bai:"Bài 15 · tr.62", hinh:"cay_cachua", hoi:"Gắn tên các bộ phận của cây vào đúng chữ a, b, c, d, e.",
-    nhom:["a","b","c","d","e"],
-    the:[{ten:"Thân",vao:[3]},{ten:"Hoa",vao:[0]},{ten:"Rễ",vao:[4]},{ten:"Lá",vao:[1]},{ten:"Quả",vao:[2]}],
-    giai:"a là hoa, b là lá, c là quả, d là thân, e là rễ."},
-   {loai:"dungsai", bai:"Bài 15 · tr.63", hinh:"cay_bophan", hoi:"Cây thường có các bộ phận: rễ, thân, lá, hoa và quả.", dung:true,
-    giai:"Đúng rồi! Có nhiều loại cây. Cây thường có rễ, thân, lá, hoa và quả."},
-   {loai:"keotha", bai:"Bài 15 · tr.65", hoi:"Xếp các cây vào đúng nhóm.",
-    nhom:["Cây bóng mát","Cây hoa","Cây ăn quả","Cây rau"],
-    the:[{hinh:"n_hoa",ten:"",vao:[1]},{hinh:"n_rau",ten:"",vao:[3]},{hinh:"n_bongmat",ten:"",vao:[0]},{hinh:"n_anqua",ten:"",vao:[2]}],
-    giai:"Cây được trồng để cho bóng mát, làm cảnh, làm thức ăn, lấy gỗ…"},
-   {loai:"chon", bai:"Bài 16 · tr.69", hinh:"cay_can", hoi:"Cây cần gì để lớn lên?",
-    chon:["Nước, không khí, ánh sáng và chất dinh dưỡng","Chỉ cần bóng tối","Không cần gì cả"], dung:0,
-    giai:"Cây cần nước, không khí, ánh sáng và chất dinh dưỡng để lớn lên."},
-   {loai:"sapxep", bai:"Bài 16 · tr.69", hinh:"cay_can", hoi:"Hạt gieo xuống đất rồi nảy mầm. Xếp đúng thứ tự mọc.",
-    buoc:[{ten:"🌱 Rễ mọc trước"},{ten:"🌿 Rồi đến thân"},{ten:"🍃 Và lá"}],
-    giai:"Sau khi hạt được gieo xuống đất, rễ sẽ mọc trước, rồi đến thân và lá."},
-   {loai:"keotha", bai:"Bài 16 · tr.66", hoi:"Việc làm nào nên, việc làm nào không nên với cây?",
-    nhom:["😊 Nên làm","☹️ Không nên"],
-    the:[{ten:"💧 Tưới nước",vao:[0]},{ten:"🌿 Bẻ cành",vao:[1]},{ten:"🌱 Nhổ cỏ",vao:[0]},{ten:"🔥 Đốt lửa dưới gốc cây",vao:[1]},
-         {ten:"🐛 Bắt sâu",vao:[0]},{ten:"👣 Dẫm vào gốc cây",vao:[1]},{ten:"🪴 Vun gốc",vao:[0]},{ten:"🔪 Khắc lên thân cây",vao:[1]}],
-    giai:"Cây cần được chăm sóc và bảo vệ: tưới nước, nhổ cỏ, vun đất, bắt sâu…"},
-   {loai:"chonhinh", bai:"Bài 16 · tr.67", hoi:"Bạn nào đang chăm sóc cây đúng cách?", hinhs:["nen_cay2","nen_cay1","nen_cay3"], dung:1,
-    giai:"Bạn đang vun gốc cây là chăm sóc cây. Bẻ cành, đốt lửa dưới gốc cây là không nên."},
-   {loai:"dungsai", bai:"Bài 16 · tr.68", hinh:"xuongrong", hoi:"Cây xương rồng có gai, em có thể sờ tay thoải mái.", dung:false,
-    giai:"Sai rồi! Hãy cẩn thận khi tiếp xúc với các cây có độc và có gai."},
-   {loai:"chon", bai:"Bài 17 · tr.72", hinh:"so_thu", hoi:"Phần lớn các con vật đều có những bộ phận nào?",
-    chon:["Đầu, thân và cơ quan di chuyển","Rễ, thân và lá","Hoa và quả"], dung:0,
-    giai:"Phần lớn các con vật đều có đầu, thân và cơ quan di chuyển."},
-   {loai:"noi", bai:"Bài 17 · tr.72", hoi:"Con vật di chuyển bằng cách nào? Hãy nối.",
-    trai:[{hinh:"cv_ong"},{hinh:"cv_ech"},{hinh:"cv_ca"}], phai:["Bay","Nhảy","Bơi"],
-    giai:"Con ong bay, con ếch nhảy, con cá bơi."},
-   {loai:"doanhinh", bai:"Bài 17 · tr.73", hinh:"cv_cua", hoi:"Đố bạn: Con gì tám cẳng hai càng? Mở ô để kiểm tra.",
-    chon:["Con cua","Con cá","Con gà"], dung:0, giai:"Đó là con cua: tám cẳng, hai càng."},
-   {loai:"keotha", bai:"Bài 17 · tr.74–75", hoi:"Con vật nào có ích, con vật nào gây hại cho con người?",
-    nhom:["😊 Có ích","☹️ Gây hại"],
-    the:[{hinh:"h_chuot",ten:"Chuột",vao:[1]},{hinh:"i_ga_con",ten:"Gà",vao:[0]},{hinh:"h_ruoi",ten:"Ruồi",vao:[1]},
-         {hinh:"i_bo",ten:"Bò kéo xe",vao:[0]},{hinh:"h_muoi",ten:"Muỗi",vao:[1]},{hinh:"cv_ca",ten:"Cá",vao:[0]},{hinh:"h_gian",ten:"Gián",vao:[1]}],
-    giai:"Các con vật có nhiều lợi ích như làm thức ăn, lấy sức kéo… nhưng một số con vật gây hại cho con người."},
-   {loai:"dungsai", bai:"Bài 17 · tr.75", hinh:"ngu_man", hoi:"Chúng ta ngủ màn để không bị muỗi đốt.", dung:true,
-    giai:"Đúng rồi! Muỗi gây hại cho con người, cần ngủ màn."},
-   {loai:"chonhinh", bai:"Bài 18 · tr.77–78", hoi:"Việc làm nào KHÔNG nên làm với vật nuôi?", hinhs:["vn_kham","treu_cho","vn_chuong"], dung:1,
-    giai:"Không nên trêu chó, dễ bị cắn. Đưa mèo đi khám, rửa chuồng là chăm sóc vật nuôi."},
-   {loai:"chon", bai:"Bài 18 · tr.78", hinh:"cho_can", hoi:"Khi bị chó, mèo cắn, em cần làm gì?",
-    chon:["Rửa vết thương, báo người lớn và đi tiêm phòng","Không nói với ai","Đánh lại con vật"], dung:0,
-    giai:"Rửa sạch vết thương dưới vòi nước, báo ngay người lớn và đi tiêm phòng."},
-   {loai:"dungsai", bai:"Bài 18 · tr.78", hinh:"om_meo", hoi:"Ôm chặt làm mèo đau là cách chơi an toàn với mèo.", dung:false,
-    giai:"Sai rồi! Làm mèo đau, nó sẽ cào đấy. Hãy cẩn thận, không để con vật cào, cắn."}
-  ]},
- { ma:"ck2", ten:"Đảo Bầu Trời", phan:"Cuối học kì 2", chude:"Chủ đề 5. Con người và sức khoẻ · Chủ đề 6. Trái Đất và bầu trời (Bài 20–28)", mau:"#4361ee", mau2:"#a0b4ff", bieu:"☀️",
-  cau:[
-   {loai:"keotha", bai:"Bài 20 · tr.85", hinh:"bp_lamgi", hoi:"Bộ phận nào – làm việc gì? Kéo việc vào đúng chữ.",
-    nhom:["a","b","c","d"],
-    the:[{ten:"🤔 Suy nghĩ",vao:[0]},{ten:"✋ Cầm nắm",vao:[2]},{ten:"🚶 Đi",vao:[3]},{ten:"↩️ Quay đầu",vao:[1]}],
-    giai:"Đầu để suy nghĩ, cổ giúp quay đầu, tay để cầm nắm, chân để đi."},
-   {loai:"noi", bai:"Bài 21 · tr.89", hoi:"Nối mỗi giác quan với việc nó giúp em làm.",
-    trai:[{ten:"👁️ Mắt"},{ten:"👂 Tai"},{ten:"👃 Mũi"},{ten:"👅 Lưỡi"},{ten:"✋ Da"}],
-    phai:["Nhìn","Nghe","Ngửi","Nếm","Sờ, cảm nhận"],
-    giai:"Năm giác quan: mắt, mũi, lưỡi, tai và da giúp em nhận biết mọi vật xung quanh."},
-   {loai:"chon", bai:"Bài 21 · tr.89", hinh:"gq_tai", hoi:"Em dùng giác quan nào để nhận biết các vật trong hình?",
-    chon:["Tai","Mũi","Lưỡi"], dung:0, giai:"Tiếng gà gáy, tiếng trống, tiếng còi xe: em nghe bằng tai."},
-   {loai:"chon", bai:"Bài 21 · tr.89", hinh:"gq_mui", hoi:"Em dùng giác quan nào để nhận biết mùi của các vật này?",
-    chon:["Mắt","Mũi","Tai"], dung:1, giai:"Mùi thơm của hoa hồng, xà phòng, nước hoa: em ngửi bằng mũi."},
-   {loai:"keotha", bai:"Bài 21 · tr.90–91", hoi:"Việc nào nên, việc nào không nên để bảo vệ mắt và tai?",
-    nhom:["😊 Nên","☹️ Không nên"],
-    the:[{hinh:"mt_maytinh",ten:"Ngồi sát màn hình",vao:[1]},{hinh:"mt_tuthe",ten:"Ngồi đúng tư thế",vao:[0]},{hinh:"mt_chocTai",ten:"Chọc vào tai bạn",vao:[1]},
-         {hinh:"mt_khammat",ten:"Khám mắt",vao:[0]},{hinh:"mt_toi",ten:"Đọc sách chỗ tối",vao:[1]},{hinh:"mt_boi",ten:"Đeo kính khi bơi",vao:[0]}],
-    giai:"Luôn chăm sóc và bảo vệ các giác quan nhé!"},
-   {loai:"chonhinh", bai:"Bài 21 · tr.92–93", hoi:"Bạn nào đang bảo vệ da khi trời nắng?", hinhs:["mui_cay","da_o","mui_ngoay"], dung:1,
-    giai:"Che ô khi trời nắng giúp bảo vệ da."},
-   {loai:"chon", bai:"Bài 22 · tr.94", hinh:"bua_an", hoi:"Một ngày, bạn Minh ăn những bữa nào?",
-    chon:["Bữa sáng, bữa trưa và bữa tối","Chỉ ăn bữa tối","Chỉ ăn bữa sáng"], dung:0,
-    giai:"Minh ăn ba bữa: bữa sáng, bữa trưa ở trường và bữa tối cùng gia đình."},
-   {loai:"keotha", bai:"Bài 22 · tr.95–97", hoi:"Việc nào nên, việc nào không nên khi ăn, uống?",
-    nhom:["😊 Nên","☹️ Không nên"],
-    the:[{hinh:"an_rau",ten:"Không chịu ăn rau",vao:[1]},{hinh:"an_ruatay",ten:"Rửa tay rồi ăn cơm",vao:[0]},{hinh:"vs_ruaqua",ten:"Rửa sạch quả",vao:[0]},
-         {hinh:"vs_day",ten:"Đậy kín thức ăn",vao:[0]},{hinh:"an_du",ten:"Ăn vừa đủ no",vao:[0]}],
-    giai:"Ăn, uống đầy đủ, an toàn giúp cơ thể khoẻ mạnh và phòng tránh bệnh tật."},
-   {loai:"chonhinh", bai:"Bài 22 · tr.97", hoi:"Em chọn thức ăn nào an toàn?", hinhs:["tp_cam","tp_banhmi","tp_ngo"], dung:1,
-    giai:"Bánh mì còn hạn sử dụng là an toàn. Cam bị mốc, ngô có ruồi đậu thì không nên ăn."},
-   {loai:"chonhinh", bai:"Bài 23 · tr.101", hoi:"Hoạt động nào là nghỉ ngơi KHÔNG hợp lí?", hinhs:["nn_ngudays","nn_tivi","nn_bien"], dung:1,
-    giai:"Xem ti vi đến tối muộn là không hợp lí. Vận động và nghỉ ngơi hợp lí giúp cơ thể khoẻ mạnh."},
-   {loai:"dungsai", bai:"Bài 24 · tr.102", hinh:"rieng_tu", hoi:"Không được cho người khác chạm vào miệng, ngực, giữa hai đùi và mông của mình.", dung:true,
-    giai:"Đúng rồi! Đó là những vùng riêng tư cần được bảo vệ."},
-   {loai:"keotha", bai:"Bài 24 · tr.103", hoi:"Hành động nào an toàn, hành động nào không an toàn?",
-    nhom:["😊 An toàn","☹️ Không an toàn"],
-    the:[{hinh:"at_om",ten:"",vao:[0]},{hinh:"at_nguoila",ten:"",vao:[1]},{hinh:"at_tam",ten:"",vao:[0]},
-         {hinh:"at_batnat",ten:"",vao:[1]},{hinh:"at_bacsi",ten:"",vao:[0]},{hinh:"at_da",ten:"",vao:[1]}],
-    giai:"Bố ôm con, mẹ tắm cho con, bác sĩ khám khi có bố mẹ bên cạnh là an toàn. Người lạ kéo tay, bị bắt nạt, bị đá là không an toàn."},
-   {loai:"chon", bai:"Bài 24 · tr.104", hinh:"goi_111", hoi:"Khi gặp tình huống không an toàn, em có thể làm gì?",
-    chon:["Gọi điện cho bố mẹ hoặc gọi tổng đài 111","Im lặng, không nói với ai","Đi theo người lạ"], dung:0,
-    giai:"Hãy đi cùng bố mẹ, bạn bè; gọi người lớn khi cần giúp đỡ. Có thể gọi tổng đài 111."},
-   {loai:"chon", bai:"Bài 26 · tr.110", hinh:"dem", hoi:"Vào ban đêm, em có thể nhìn thấy gì trên bầu trời?",
-    chon:["Mây, Mặt Trăng và các vì sao","Mặt Trời chói chang","Cầu vồng"], dung:0,
-    giai:"Ban ngày nhìn thấy mây và Mặt Trời; ban đêm nhìn thấy mây, Mặt Trăng và các vì sao."},
-   {loai:"keotha", bai:"Bài 26 · tr.113", hoi:"Hoạt động nào diễn ra vào ban ngày, ban đêm?",
-    nhom:["☀️ Ban ngày","🌙 Ban đêm"],
-    the:[{hinh:"nd_choi",ten:"",vao:[0]},{hinh:"nd_ngu",ten:"",vao:[1]},{hinh:"nd_hoc",ten:"",vao:[0]},{hinh:"nd_toi",ten:"",vao:[1]}],
-    giai:"Đi học, vui chơi ngoài trời vào ban ngày. Học bài buổi tối và đi ngủ vào ban đêm."},
-   {loai:"dungsai", bai:"Bài 26 · tr.108", hinh:"nhin_mt", hoi:"Em có thể nhìn thẳng vào Mặt Trời.", dung:false,
-    giai:"Sai rồi! Không được nhìn trực tiếp vào Mặt Trời. Nhớ đội mũ, nón khi đi dưới trời nắng."},
-   {loai:"chonhinh", bai:"Bài 27 · tr.116", hoi:"Hình nào cho biết trời có gió?", hinhs:["tt_gio","tt_lang"], dung:0,
-    giai:"Lá cờ bay phấp phới, chong chóng quay: trời có gió."},
-   {loai:"keotha", bai:"Bài 27–28 · tr.115, 120", hoi:"Chọn đồ dùng phù hợp với thời tiết.",
-    nhom:["🌧️ Trời mưa","☀️ Trời nắng","❄️ Trời lạnh"],
-    the:[{hinh:"tt_aomua",ten:"Áo mưa",vao:[0]},{hinh:"tt_muvanh",ten:"Mũ",vao:[1]},{hinh:"tt_aophao",ten:"Áo ấm",vao:[2]},
-         {hinh:"tt_o",ten:"Ô",vao:[0,1]},{hinh:"tt_aoba",ten:"Áo, quần mỏng",vao:[1]}],
-    giai:"Cần theo dõi dự báo thời tiết để lựa chọn trang phục phù hợp."},
-   {loai:"chonhinh", bai:"Bài 27 · tr.117", hoi:"Thời tiết nào chúng ta KHÔNG nên ra ngoài?", hinhs:["tt_dieu","tt_bao"], dung:1,
-    giai:"Trời giông bão, mưa to, gió mạnh thì không nên ra ngoài."},
-   {loai:"dungsai", bai:"Bài 27 · tr.115", hinh:"set", hoi:"Trú mưa dưới gốc cây to khi có sấm sét là an toàn.", dung:false,
-    giai:"Sai rồi! Khi có sấm sét, không đứng trú dưới gốc cây to."}
-  ]}
+ {
+  "ma": "gk1",
+  "ten": "Đảo Mái Ấm",
+  "phan": "Giữa học kì 1",
+  "chude": "Chủ đề 1. Gia đình · Chủ đề 2. Trường học (Bài 1–9)",
+  "mau": "#ff9f1c",
+  "mau2": "#ffbf69",
+  "bieu": "🏠",
+  "cau": [
+   {
+    "loai": "chon",
+    "bai": "Bài 1 · tr.6",
+    "hinh": "gd_hoa",
+    "hoi": "Gia đình bạn Hoa có những ai?",
+    "chon": [
+     "Ông bà, bố mẹ, Hoa và em trai",
+     "Cô giáo và các bạn",
+     "Chỉ có bố mẹ và Hoa"
+    ],
+    "dung": 0,
+    "giai": "Gia đình Hoa có ông bà, bố mẹ, Hoa và em trai."
+   },
+   {
+    "loai": "dungsai",
+    "bai": "Bài 1 · tr.9",
+    "hinh": "gd_yeuthuong",
+    "hoi": "Trong gia đình, mọi người yêu thương, chăm sóc lẫn nhau.",
+    "dung": true,
+    "giai": "Đúng rồi! Gia đình có ông bà, cha mẹ, anh chị em; mọi người yêu thương, chăm sóc lẫn nhau."
+   },
+   {
+    "loai": "dungsai",
+    "bai": "Bài 2 · tr.13",
+    "hinh": "nha_tranh",
+    "hoi": "Nhà ở là nơi sinh sống của mọi người trong gia đình.",
+    "dung": true,
+    "giai": "Đúng rồi! Nhà ở là nơi sinh sống của mọi người trong gia đình."
+   },
+   {
+    "loai": "keotha",
+    "bai": "Bài 2 · tr.13",
+    "hoi": "Xếp đồ dùng vào các phòng cho phù hợp.",
+    "nhom": [
+     "Phòng khách",
+     "Phòng ngủ",
+     "Bếp",
+     "Phòng tắm"
+    ],
+    "the": [
+     {
+      "hinh": "do_goi",
+      "ten": "Gối",
+      "vao": [
+       1
+      ]
+     },
+     {
+      "hinh": "do_chao",
+      "ten": "Chảo",
+      "vao": [
+       2
+      ]
+     },
+     {
+      "hinh": "do_banchai",
+      "ten": "Bàn chải đánh răng",
+      "vao": [
+       3
+      ]
+     },
+     {
+      "hinh": "do_amchen",
+      "ten": "Bộ ấm chén",
+      "vao": [
+       0,
+       2
+      ]
+     },
+     {
+      "hinh": "do_sofa",
+      "ten": "Ghế sô-pha",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "do_khan",
+      "ten": "Khăn tắm",
+      "vao": [
+       3
+      ]
+     }
+    ],
+    "giai": "Gối ở phòng ngủ, chảo ở bếp, bàn chải và khăn tắm ở phòng tắm, ghế sô-pha ở phòng khách."
+   },
+   {
+    "loai": "doanhinh",
+    "bai": "Bài 5 · tr.22",
+    "hinh": "tu_lanh",
+    "hoi": "Mở từng ô và đoán: đây là đồ dùng gì?",
+    "chon": [
+     "Ti vi",
+     "Tủ lạnh",
+     "Giường ngủ"
+    ],
+    "dung": 1,
+    "giai": "Đó là cái tủ lạnh — đồ dùng để giữ thức ăn tươi lâu."
+   },
+   {
+    "loai": "chonhinh",
+    "bai": "Bài 3 · tr.16",
+    "hoi": "Căn phòng nào gọn gàng hơn?",
+    "hinhs": [
+     "phong_bua",
+     "phong_gon"
+    ],
+    "dung": 1,
+    "giai": "Phòng thứ hai gọn gàng hơn. Cần giữ vệ sinh và sắp xếp đồ dùng gọn gàng."
+   },
+   {
+    "loai": "chon",
+    "bai": "Bài 4 · tr.18",
+    "hinh": "bep_dao",
+    "hoi": "Đồ dùng nào sắc nhọn, có thể gây nguy hiểm?",
+    "chon": [
+     "Con dao",
+     "Quyển sách",
+     "Cái gối"
+    ],
+    "dung": 0,
+    "giai": "Dao là đồ dùng sắc nhọn. Các bạn hãy cẩn thận với đồ dùng sắc nhọn nhé!"
+   },
+   {
+    "loai": "chonhinh",
+    "bai": "Bài 4 · tr.20",
+    "hoi": "Cách cắm phích điện nào đúng?",
+    "hinhs": [
+     "phich1",
+     "phich2",
+     "phich3"
+    ],
+    "dung": 2,
+    "giai": "Hình thứ ba đúng: lau khô tay rồi cầm vào phần nhựa của phích cắm."
+   },
+   {
+    "loai": "chon",
+    "bai": "Bài 4 · tr.20",
+    "hinh": "bong",
+    "hoi": "Em của Hoa bị bỏng. Cần làm gì?",
+    "chon": [
+     "Giấu đi, không nói với ai",
+     "Lấy tay xoa thật mạnh vào chỗ bỏng",
+     "Để vết bỏng dưới vòi nước mát và báo ngay cho người lớn"
+    ],
+    "dung": 2,
+    "giai": "Cần để vết bỏng dưới vòi nước mát và gọi ngay cho người lớn giúp đỡ."
+   },
+   {
+    "loai": "dungsai",
+    "bai": "Bài 4 · tr.21",
+    "hinh": "o_dien",
+    "hoi": "Bạn trai trong hình đang làm việc an toàn.",
+    "dung": false,
+    "giai": "Sai rồi! Chọc vật vào ổ điện rất nguy hiểm. Nhớ sử dụng đồ dùng an toàn và đúng cách."
+   },
+   {
+    "loai": "dungsai",
+    "bai": "Bài 6 · tr.26",
+    "hinh": "muon_but",
+    "hoi": "Bạn gái cho bạn mượn bút là biết giúp đỡ bạn bè.",
+    "dung": true,
+    "giai": "Đúng rồi! Ở lớp, các bạn biết giúp đỡ nhau."
+   },
+   {
+    "loai": "noi",
+    "bai": "Bài 7 · tr.32–33",
+    "hoi": "Nối mỗi người trong trường với công việc của họ.",
+    "trai": [
+     {
+      "hinh": "gv_day"
+     },
+     {
+      "hinh": "yte"
+     },
+     {
+      "hinh": "thuvien_nv"
+     },
+     {
+      "hinh": "baove"
+     }
+    ],
+    "phai": [
+     "Dạy học",
+     "Khám, chăm sóc sức khoẻ",
+     "Cho mượn sách",
+     "Trông coi cổng trường"
+    ],
+    "giai": "Cô giáo dạy học, nhân viên y tế chăm sóc sức khoẻ, cô thư viện cho mượn sách, bác bảo vệ trông coi cổng trường."
+   },
+   {
+    "loai": "chonhinh",
+    "bai": "Bài 7 · tr.30",
+    "hoi": "Đâu là thư viện của trường?",
+    "hinhs": [
+     "p_yte",
+     "p_thuvien",
+     "p_maytinh"
+    ],
+    "dung": 1,
+    "giai": "Thư viện có nhiều giá sách để các bạn mượn sách đọc."
+   },
+   {
+    "loai": "keotha",
+    "bai": "Bài 8 · tr.36–37",
+    "hoi": "Trò chơi nào an toàn, trò chơi nào không an toàn?",
+    "nhom": [
+     "😊 An toàn",
+     "☹️ Không an toàn"
+    ],
+    "the": [
+     {
+      "hinh": "nhay_day",
+      "ten": "Nhảy dây",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "treo_cay",
+      "ten": "Trèo cây",
+      "vao": [
+       1
+      ]
+     },
+     {
+      "hinh": "o_an_quan",
+      "ten": "Chơi ô ăn quan",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "truot_cauthang",
+      "ten": "Trượt tay vịn cầu thang",
+      "vao": [
+       1
+      ]
+     },
+     {
+      "hinh": "cuop_co",
+      "ten": "Cướp cờ",
+      "vao": [
+       0
+      ]
+     }
+    ],
+    "giai": "Nhảy dây, ô ăn quan, cướp cờ là trò chơi an toàn. Trèo cây, trượt tay vịn cầu thang rất nguy hiểm."
+   },
+   {
+    "loai": "dungsai",
+    "bai": "Bài 8 · tr.38",
+    "hinh": "up_coc",
+    "hoi": "Các bạn úp cốc xuống để giữ vệ sinh.",
+    "dung": true,
+    "giai": "Đúng rồi! Cùng giữ cho trường, lớp luôn sạch đẹp."
+   },
+   {
+    "loai": "dungsai",
+    "bai": "Bài 8 · tr.39",
+    "hinh": "ve_tuong",
+    "hoi": "Vẽ lên tường lớp học là việc nên làm.",
+    "dung": false,
+    "giai": "Sai rồi! Bạn đừng vẽ lên tường. Cùng giữ cho trường, lớp luôn sạch đẹp."
+   },
+   {
+    "loai": "chon",
+    "bai": "Bài 9 · tr.41",
+    "hinh": "nghich_nuoc",
+    "hoi": "Các bạn trong hình đang làm gì?",
+    "chon": [
+     "Tưới cây giúp trường",
+     "Té nước, nghịch nước — không nên",
+     "Rửa tay đúng cách — nên làm"
+    ],
+    "dung": 1,
+    "giai": "Các bạn đang nghịch nước, dễ trơn ngã và lãng phí nước. Không nên làm như vậy."
+   }
+  ]
+ },
+ {
+  "ma": "ck1",
+  "ten": "Đảo Xóm Làng",
+  "phan": "Cuối học kì 1",
+  "chude": "Chủ đề 3. Cộng đồng địa phương (Bài 10–14)",
+  "mau": "#2ec4b6",
+  "mau2": "#9be7df",
+  "bieu": "🏘️",
+  "cau": [
+   {
+    "loai": "chon",
+    "bai": "Bài 10 · tr.42",
+    "hinh": "que",
+    "hoi": "Bức tranh Minh về thăm quê có những gì?",
+    "chon": [
+     "Trạm y tế, bưu điện, chợ, cánh đồng",
+     "Siêu thị, rạp chiếu phim, toà nhà cao",
+     "Biển, tàu thuỷ, hòn đảo"
+    ],
+    "dung": 0,
+    "giai": "Quê của Minh có trạm y tế, bưu điện, chợ, cánh đồng lúa, trường học."
+   },
+   {
+    "loai": "keotha",
+    "bai": "Bài 10 · tr.42–44",
+    "hoi": "Cảnh nào trong tranh làng quê, cảnh nào trong tranh thành phố?",
+    "nhom": [
+     "🌾 Làng quê",
+     "🏙️ Thành phố"
+    ],
+    "the": [
+     {
+      "hinh": "q_trau",
+      "ten": "Dắt trâu",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "tp_xebuyt",
+      "ten": "Xe buýt",
+      "vao": [
+       1
+      ]
+     },
+     {
+      "hinh": "q_ruong",
+      "ten": "Ruộng lúa",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "tp_sieuthi",
+      "ten": "Siêu thị, rạp chiếu phim",
+      "vao": [
+       1
+      ]
+     },
+     {
+      "hinh": "tp_toanha",
+      "ten": "Toà nhà cao",
+      "vao": [
+       1
+      ]
+     },
+     {
+      "hinh": "q_cho",
+      "ten": "Chợ quê",
+      "vao": [
+       0
+      ]
+     }
+    ],
+    "giai": "Mỗi nơi sống có những quang cảnh khác nhau. Yêu quý, gắn bó với nơi mình sống nhé!"
+   },
+   {
+    "loai": "noi",
+    "bai": "Bài 11 · tr.46–47",
+    "hoi": "Nối mỗi người với công việc của họ.",
+    "trai": [
+     {
+      "hinh": "nn_bacsi"
+     },
+     {
+      "hinh": "nn_cuuhoa"
+     },
+     {
+      "hinh": "nn_daubep"
+     },
+     {
+      "hinh": "nn_csgt"
+     }
+    ],
+    "phai": [
+     "Khám bệnh",
+     "Chữa cháy",
+     "Nấu ăn",
+     "Điều khiển giao thông"
+    ],
+    "giai": "Bác sĩ khám bệnh, chú lính cứu hoả chữa cháy, đầu bếp nấu ăn, chú cảnh sát điều khiển giao thông."
+   },
+   {
+    "loai": "sapxep",
+    "bai": "Bài 11 · tr.48",
+    "hoi": "Xếp các tranh theo đúng thứ tự: từ cây lúa đến bát cơm.",
+    "buoc": [
+     {
+      "hinh": "ln_cay",
+      "ten": "Bác nông dân cấy lúa"
+     },
+     {
+      "hinh": "ln_lua",
+      "ten": "Thu được lúa, gạo"
+     },
+     {
+      "hinh": "ln_an",
+      "ten": "Bạn nhỏ ăn cơm"
+     }
+    ],
+    "giai": "Nhờ bác nông dân trồng lúa mà chúng ta có gạo để ăn. Công việc nào cũng có ích."
+   },
+   {
+    "loai": "dungsai",
+    "bai": "Bài 11 · tr.49",
+    "hinh": "ln_quy",
+    "hoi": "Bất kì công việc nào đem lại lợi ích cho xã hội đều đáng quý.",
+    "dung": true,
+    "giai": "Đúng rồi! Bất kì công việc nào đem lại lợi ích cho xã hội đều đáng quý."
+   },
+   {
+    "loai": "chon",
+    "bai": "Bài 12 · tr.50",
+    "hinh": "tet",
+    "hoi": "Tết âm lịch còn được gọi là gì?",
+    "chon": [
+     "Ngày khai giảng",
+     "Tết Trung thu",
+     "Tết Nguyên đán hay Tết cổ truyền"
+    ],
+    "dung": 2,
+    "giai": "Tết âm lịch còn gọi là Tết Nguyên đán hay Tết cổ truyền."
+   },
+   {
+    "loai": "doanhinh",
+    "bai": "Bài 12 · tr.51",
+    "hinh": "tet_banhchung",
+    "hoi": "Mở từng ô và đoán: gia đình Hoa đang làm gì để chuẩn bị Tết?",
+    "chon": [
+     "Gói bánh chưng",
+     "Trồng cây",
+     "Đi học"
+    ],
+    "dung": 0,
+    "giai": "Cả nhà đang gói bánh chưng đón Tết."
+   },
+   {
+    "loai": "chon",
+    "bai": "Bài 12 · tr.52",
+    "hinh": "trung_thu",
+    "hoi": "Hai bức tranh nói về ngày tết nào dành cho thiếu nhi?",
+    "chon": [
+     "Tết Nguyên đán",
+     "Tết Trung thu",
+     "Ngày Nhà giáo"
+    ],
+    "dung": 1,
+    "giai": "Tết Trung thu là ngày tết dành cho thiếu nhi: rước đèn, phá cỗ dưới trăng."
+   },
+   {
+    "loai": "noi",
+    "bai": "Bài 13 · tr.55",
+    "hoi": "Nối mỗi đèn tín hiệu với ý nghĩa của nó.",
+    "trai": [
+     {
+      "hinh": "den_xanh"
+     },
+     {
+      "hinh": "den_vang"
+     },
+     {
+      "hinh": "den_do"
+     }
+    ],
+    "phai": [
+     "Được đi",
+     "Giảm tốc độ",
+     "Dừng lại"
+    ],
+    "giai": "Đèn xanh: được đi. Đèn vàng: giảm tốc độ. Đèn đỏ: dừng lại."
+   },
+   {
+    "loai": "noi",
+    "bai": "Bài 13 · tr.55",
+    "hoi": "Nối mỗi biển báo với tên của nó.",
+    "trai": [
+     {
+      "hinh": "bb_dibo"
+     },
+     {
+      "hinh": "bb_camdibo"
+     },
+     {
+      "hinh": "bb_nguocchieu"
+     },
+     {
+      "hinh": "bb_sangngang"
+     }
+    ],
+    "phai": [
+     "Đường dành cho người đi bộ",
+     "Cấm người đi bộ",
+     "Cấm đi ngược chiều",
+     "Chỉ dẫn người đi bộ sang ngang"
+    ],
+    "giai": "Nhớ tuân thủ đèn tín hiệu và biển báo giao thông."
+   },
+   {
+    "loai": "chonhinh",
+    "bai": "Bài 13 · tr.55",
+    "hoi": "Biển nào cảnh báo phía trước có trẻ em?",
+    "hinhs": [
+     "bb_dalo",
+     "bb_benpha",
+     "bb_treem"
+    ],
+    "dung": 2,
+    "giai": "Biển có hình hai bạn nhỏ là biển cảnh báo phía trước có trẻ em."
+   },
+   {
+    "loai": "chon",
+    "bai": "Bài 13 · tr.55",
+    "hinh": "loi_suoi",
+    "hoi": "Các bạn trong hình đang làm gì? Có an toàn không?",
+    "chon": [
+     "Qua đường ở vạch kẻ — an toàn",
+     "Đi trên vỉa hè — an toàn",
+     "Lội qua dòng nước — không an toàn"
+    ],
+    "dung": 2,
+    "giai": "Lội qua dòng nước rất nguy hiểm, dễ bị ngã, bị nước cuốn."
+   },
+   {
+    "loai": "dungsai",
+    "bai": "Bài 13 · tr.57",
+    "hinh": "duong_hs",
+    "hoi": "Đi bộ trên vỉa hè; sang đường nơi có vạch dành cho người đi bộ.",
+    "dung": true,
+    "giai": "Đúng rồi! Đi bộ trên vỉa hè hoặc sát mép đường bên phải. Sang đường nơi có vạch dành cho người đi bộ."
+   },
+   {
+    "loai": "dungsai",
+    "bai": "Bài 13 · tr.57",
+    "hinh": "mu_bh",
+    "hoi": "Ngồi sau xe máy, em cần cài mũ bảo hiểm cẩn thận.",
+    "dung": true,
+    "giai": "Đúng rồi! Con nhớ cài mũ cẩn thận nhé!"
+   },
+   {
+    "loai": "keotha",
+    "bai": "Bài 14 · tr.58",
+    "hoi": "Xếp các bức tranh vào đúng nội dung.",
+    "nhom": [
+     "Quang cảnh",
+     "Giao thông",
+     "Công việc",
+     "Lễ hội"
+    ],
+    "the": [
+     {
+      "hinh": "st_giaothong",
+      "ten": "",
+      "vao": [
+       1
+      ]
+     },
+     {
+      "hinh": "st_lehoi",
+      "ten": "",
+      "vao": [
+       3
+      ]
+     },
+     {
+      "hinh": "st_quangcanh",
+      "ten": "",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "st_congviec",
+      "ten": "",
+      "vao": [
+       2
+      ]
+     }
+    ],
+    "giai": "Tranh nhà và cánh đồng: quang cảnh. Tranh qua đường: giao thông. Tranh nhổ khoai: công việc. Tranh hoa đào, dưa hấu: lễ hội Tết."
+   }
+  ]
+ },
+ {
+  "ma": "gk2",
+  "ten": "Đảo Xanh Tươi",
+  "phan": "Giữa học kì 2",
+  "chude": "Chủ đề 4. Thực vật và động vật (Bài 15–19)",
+  "mau": "#70b33b",
+  "mau2": "#b7e08a",
+  "bieu": "🌳",
+  "cau": [
+   {
+    "loai": "keotha",
+    "bai": "Bài 15 · tr.62",
+    "hinh": "cay_cachua",
+    "hoi": "Gắn tên các bộ phận của cây vào đúng chữ a, b, c, d, e.",
+    "nhom": [
+     "a",
+     "b",
+     "c",
+     "d",
+     "e"
+    ],
+    "the": [
+     {
+      "ten": "Thân",
+      "vao": [
+       3
+      ]
+     },
+     {
+      "ten": "Hoa",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "ten": "Rễ",
+      "vao": [
+       4
+      ]
+     },
+     {
+      "ten": "Lá",
+      "vao": [
+       1
+      ]
+     },
+     {
+      "ten": "Quả",
+      "vao": [
+       2
+      ]
+     }
+    ],
+    "giai": "a là hoa, b là lá, c là quả, d là thân, e là rễ."
+   },
+   {
+    "loai": "dungsai",
+    "bai": "Bài 15 · tr.63",
+    "hinh": "cay_bophan",
+    "hoi": "Cây thường có các bộ phận: rễ, thân, lá, hoa và quả.",
+    "dung": true,
+    "giai": "Đúng rồi! Có nhiều loại cây. Cây thường có rễ, thân, lá, hoa và quả."
+   },
+   {
+    "loai": "keotha",
+    "bai": "Bài 15 · tr.65",
+    "hoi": "Xếp các cây vào đúng nhóm.",
+    "nhom": [
+     "Cây bóng mát",
+     "Cây hoa",
+     "Cây ăn quả",
+     "Cây rau"
+    ],
+    "the": [
+     {
+      "hinh": "n_hoa",
+      "ten": "",
+      "vao": [
+       1
+      ]
+     },
+     {
+      "hinh": "n_rau",
+      "ten": "",
+      "vao": [
+       3
+      ]
+     },
+     {
+      "hinh": "n_bongmat",
+      "ten": "",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "n_anqua",
+      "ten": "",
+      "vao": [
+       2
+      ]
+     }
+    ],
+    "giai": "Cây được trồng để cho bóng mát, làm cảnh, làm thức ăn, lấy gỗ…"
+   },
+   {
+    "loai": "chon",
+    "bai": "Bài 16 · tr.69",
+    "hinh": "cay_can",
+    "hoi": "Cây cần gì để lớn lên?",
+    "chon": [
+     "Nước, không khí, ánh sáng và chất dinh dưỡng",
+     "Không cần gì cả",
+     "Chỉ cần bóng tối"
+    ],
+    "dung": 0,
+    "giai": "Cây cần nước, không khí, ánh sáng và chất dinh dưỡng để lớn lên."
+   },
+   {
+    "loai": "sapxep",
+    "bai": "Bài 16 · tr.69",
+    "hinh": "cay_can",
+    "hoi": "Hạt gieo xuống đất rồi nảy mầm. Xếp đúng thứ tự mọc.",
+    "buoc": [
+     {
+      "ten": "🌱 Rễ mọc trước"
+     },
+     {
+      "ten": "🌿 Rồi đến thân"
+     },
+     {
+      "ten": "🍃 Và lá"
+     }
+    ],
+    "giai": "Sau khi hạt được gieo xuống đất, rễ sẽ mọc trước, rồi đến thân và lá."
+   },
+   {
+    "loai": "keotha",
+    "bai": "Bài 16 · tr.66",
+    "hoi": "Việc làm nào nên, việc làm nào không nên với cây?",
+    "nhom": [
+     "😊 Nên làm",
+     "☹️ Không nên"
+    ],
+    "the": [
+     {
+      "ten": "💧 Tưới nước",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "ten": "🌿 Bẻ cành",
+      "vao": [
+       1
+      ]
+     },
+     {
+      "ten": "🌱 Nhổ cỏ",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "ten": "🔥 Đốt lửa dưới gốc cây",
+      "vao": [
+       1
+      ]
+     },
+     {
+      "ten": "🐛 Bắt sâu",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "ten": "👣 Dẫm vào gốc cây",
+      "vao": [
+       1
+      ]
+     },
+     {
+      "ten": "🪴 Vun gốc",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "ten": "🔪 Khắc lên thân cây",
+      "vao": [
+       1
+      ]
+     }
+    ],
+    "giai": "Cây cần được chăm sóc và bảo vệ: tưới nước, nhổ cỏ, vun đất, bắt sâu…"
+   },
+   {
+    "loai": "chonhinh",
+    "bai": "Bài 16 · tr.67",
+    "hoi": "Bạn nào đang chăm sóc cây đúng cách?",
+    "hinhs": [
+     "nen_cay2",
+     "nen_cay1",
+     "nen_cay3"
+    ],
+    "dung": 1,
+    "giai": "Bạn đang vun gốc cây là chăm sóc cây. Bẻ cành, đốt lửa dưới gốc cây là không nên."
+   },
+   {
+    "loai": "dungsai",
+    "bai": "Bài 16 · tr.68",
+    "hinh": "xuongrong",
+    "hoi": "Cây xương rồng có gai, em có thể sờ tay thoải mái.",
+    "dung": false,
+    "giai": "Sai rồi! Hãy cẩn thận khi tiếp xúc với các cây có độc và có gai."
+   },
+   {
+    "loai": "chon",
+    "bai": "Bài 17 · tr.72",
+    "hinh": "so_thu",
+    "hoi": "Phần lớn các con vật đều có những bộ phận nào?",
+    "chon": [
+     "Rễ, thân và lá",
+     "Hoa và quả",
+     "Đầu, thân và cơ quan di chuyển"
+    ],
+    "dung": 2,
+    "giai": "Phần lớn các con vật đều có đầu, thân và cơ quan di chuyển."
+   },
+   {
+    "loai": "noi",
+    "bai": "Bài 17 · tr.72",
+    "hoi": "Con vật di chuyển bằng cách nào? Hãy nối.",
+    "trai": [
+     {
+      "hinh": "cv_ong"
+     },
+     {
+      "hinh": "cv_ech"
+     },
+     {
+      "hinh": "cv_ca"
+     }
+    ],
+    "phai": [
+     "Bay",
+     "Nhảy",
+     "Bơi"
+    ],
+    "giai": "Con ong bay, con ếch nhảy, con cá bơi."
+   },
+   {
+    "loai": "doanhinh",
+    "bai": "Bài 17 · tr.73",
+    "hinh": "cv_cua",
+    "hoi": "Đố bạn: Con gì tám cẳng hai càng? Mở ô để kiểm tra.",
+    "chon": [
+     "Con cá",
+     "Con cua",
+     "Con gà"
+    ],
+    "dung": 1,
+    "giai": "Đó là con cua: tám cẳng, hai càng."
+   },
+   {
+    "loai": "keotha",
+    "bai": "Bài 17 · tr.74–75",
+    "hoi": "Con vật nào có ích, con vật nào gây hại cho con người?",
+    "nhom": [
+     "😊 Có ích",
+     "☹️ Gây hại"
+    ],
+    "the": [
+     {
+      "hinh": "h_chuot",
+      "ten": "Chuột",
+      "vao": [
+       1
+      ]
+     },
+     {
+      "hinh": "i_ga_con",
+      "ten": "Gà",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "h_ruoi",
+      "ten": "Ruồi",
+      "vao": [
+       1
+      ]
+     },
+     {
+      "hinh": "i_bo",
+      "ten": "Bò kéo xe",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "h_muoi",
+      "ten": "Muỗi",
+      "vao": [
+       1
+      ]
+     },
+     {
+      "hinh": "cv_ca",
+      "ten": "Cá",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "h_gian",
+      "ten": "Gián",
+      "vao": [
+       1
+      ]
+     }
+    ],
+    "giai": "Các con vật có nhiều lợi ích như làm thức ăn, lấy sức kéo… nhưng một số con vật gây hại cho con người."
+   },
+   {
+    "loai": "dungsai",
+    "bai": "Bài 17 · tr.75",
+    "hinh": "ngu_man",
+    "hoi": "Chúng ta ngủ màn để không bị muỗi đốt.",
+    "dung": true,
+    "giai": "Đúng rồi! Muỗi gây hại cho con người, cần ngủ màn."
+   },
+   {
+    "loai": "chonhinh",
+    "bai": "Bài 18 · tr.77–78",
+    "hoi": "Việc làm nào KHÔNG nên làm với vật nuôi?",
+    "hinhs": [
+     "vn_kham",
+     "treu_cho",
+     "vn_chuong"
+    ],
+    "dung": 1,
+    "giai": "Không nên trêu chó, dễ bị cắn. Đưa mèo đi khám, rửa chuồng là chăm sóc vật nuôi."
+   },
+   {
+    "loai": "chon",
+    "bai": "Bài 18 · tr.78",
+    "hinh": "cho_can",
+    "hoi": "Khi bị chó, mèo cắn, em cần làm gì?",
+    "chon": [
+     "Đánh lại con vật",
+     "Không nói với ai",
+     "Rửa vết thương, báo người lớn và đi tiêm phòng"
+    ],
+    "dung": 2,
+    "giai": "Rửa sạch vết thương dưới vòi nước, báo ngay người lớn và đi tiêm phòng."
+   },
+   {
+    "loai": "dungsai",
+    "bai": "Bài 18 · tr.78",
+    "hinh": "om_meo",
+    "hoi": "Ôm chặt làm mèo đau là cách chơi an toàn với mèo.",
+    "dung": false,
+    "giai": "Sai rồi! Làm mèo đau, nó sẽ cào đấy. Hãy cẩn thận, không để con vật cào, cắn."
+   }
+  ]
+ },
+ {
+  "ma": "ck2",
+  "ten": "Đảo Bầu Trời",
+  "phan": "Cuối học kì 2",
+  "chude": "Chủ đề 5. Con người và sức khoẻ · Chủ đề 6. Trái Đất và bầu trời (Bài 20–28)",
+  "mau": "#4361ee",
+  "mau2": "#a0b4ff",
+  "bieu": "☀️",
+  "cau": [
+   {
+    "loai": "keotha",
+    "bai": "Bài 20 · tr.85",
+    "hinh": "bp_lamgi",
+    "hoi": "Bộ phận nào – làm việc gì? Kéo việc vào đúng chữ.",
+    "nhom": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ],
+    "the": [
+     {
+      "ten": "🤔 Suy nghĩ",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "ten": "✋ Cầm nắm",
+      "vao": [
+       2
+      ]
+     },
+     {
+      "ten": "🚶 Đi",
+      "vao": [
+       3
+      ]
+     },
+     {
+      "ten": "↩️ Quay đầu",
+      "vao": [
+       1
+      ]
+     }
+    ],
+    "giai": "Đầu để suy nghĩ, cổ giúp quay đầu, tay để cầm nắm, chân để đi."
+   },
+   {
+    "loai": "noi",
+    "bai": "Bài 21 · tr.89",
+    "hoi": "Nối mỗi giác quan với việc nó giúp em làm.",
+    "trai": [
+     {
+      "ten": "👁️ Mắt"
+     },
+     {
+      "ten": "👂 Tai"
+     },
+     {
+      "ten": "👃 Mũi"
+     },
+     {
+      "ten": "👅 Lưỡi"
+     },
+     {
+      "ten": "✋ Da"
+     }
+    ],
+    "phai": [
+     "Nhìn",
+     "Nghe",
+     "Ngửi",
+     "Nếm",
+     "Sờ, cảm nhận"
+    ],
+    "giai": "Năm giác quan: mắt, mũi, lưỡi, tai và da giúp em nhận biết mọi vật xung quanh."
+   },
+   {
+    "loai": "chon",
+    "bai": "Bài 21 · tr.89",
+    "hinh": "gq_tai",
+    "hoi": "Em dùng giác quan nào để nhận biết các vật trong hình?",
+    "chon": [
+     "Lưỡi",
+     "Mũi",
+     "Tai"
+    ],
+    "dung": 2,
+    "giai": "Tiếng gà gáy, tiếng trống, tiếng còi xe: em nghe bằng tai."
+   },
+   {
+    "loai": "chon",
+    "bai": "Bài 21 · tr.89",
+    "hinh": "gq_mui",
+    "hoi": "Em dùng giác quan nào để nhận biết mùi của các vật này?",
+    "chon": [
+     "Mũi",
+     "Tai",
+     "Mắt"
+    ],
+    "dung": 0,
+    "giai": "Mùi thơm của hoa hồng, xà phòng, nước hoa: em ngửi bằng mũi."
+   },
+   {
+    "loai": "keotha",
+    "bai": "Bài 21 · tr.90–91",
+    "hoi": "Việc nào nên, việc nào không nên để bảo vệ mắt và tai?",
+    "nhom": [
+     "😊 Nên",
+     "☹️ Không nên"
+    ],
+    "the": [
+     {
+      "hinh": "mt_maytinh",
+      "ten": "Ngồi sát màn hình",
+      "vao": [
+       1
+      ]
+     },
+     {
+      "hinh": "mt_tuthe",
+      "ten": "Ngồi đúng tư thế",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "mt_chocTai",
+      "ten": "Chọc vào tai bạn",
+      "vao": [
+       1
+      ]
+     },
+     {
+      "hinh": "mt_khammat",
+      "ten": "Khám mắt",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "mt_toi",
+      "ten": "Đọc sách chỗ tối",
+      "vao": [
+       1
+      ]
+     },
+     {
+      "hinh": "mt_boi",
+      "ten": "Đeo kính khi bơi",
+      "vao": [
+       0
+      ]
+     }
+    ],
+    "giai": "Luôn chăm sóc và bảo vệ các giác quan nhé!"
+   },
+   {
+    "loai": "chonhinh",
+    "bai": "Bài 21 · tr.92–93",
+    "hoi": "Bạn nào đang bảo vệ da khi trời nắng?",
+    "hinhs": [
+     "mui_cay",
+     "da_o",
+     "mui_ngoay"
+    ],
+    "dung": 1,
+    "giai": "Che ô khi trời nắng giúp bảo vệ da."
+   },
+   {
+    "loai": "chon",
+    "bai": "Bài 22 · tr.94",
+    "hinh": "bua_an",
+    "hoi": "Một ngày, bạn Minh ăn những bữa nào?",
+    "chon": [
+     "Bữa sáng, bữa trưa và bữa tối",
+     "Chỉ ăn bữa tối",
+     "Chỉ ăn bữa sáng"
+    ],
+    "dung": 0,
+    "giai": "Minh ăn ba bữa: bữa sáng, bữa trưa ở trường và bữa tối cùng gia đình."
+   },
+   {
+    "loai": "keotha",
+    "bai": "Bài 22 · tr.95–97",
+    "hoi": "Việc nào nên, việc nào không nên khi ăn, uống?",
+    "nhom": [
+     "😊 Nên",
+     "☹️ Không nên"
+    ],
+    "the": [
+     {
+      "hinh": "an_rau",
+      "ten": "Không chịu ăn rau",
+      "vao": [
+       1
+      ]
+     },
+     {
+      "hinh": "an_ruatay",
+      "ten": "Rửa tay rồi ăn cơm",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "vs_ruaqua",
+      "ten": "Rửa sạch quả",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "vs_day",
+      "ten": "Đậy kín thức ăn",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "an_du",
+      "ten": "Ăn vừa đủ no",
+      "vao": [
+       0
+      ]
+     }
+    ],
+    "giai": "Ăn, uống đầy đủ, an toàn giúp cơ thể khoẻ mạnh và phòng tránh bệnh tật."
+   },
+   {
+    "loai": "chonhinh",
+    "bai": "Bài 22 · tr.97",
+    "hoi": "Em chọn thức ăn nào an toàn?",
+    "hinhs": [
+     "tp_cam",
+     "tp_banhmi",
+     "tp_ngo"
+    ],
+    "dung": 1,
+    "giai": "Bánh mì còn hạn sử dụng là an toàn. Cam bị mốc, ngô có ruồi đậu thì không nên ăn."
+   },
+   {
+    "loai": "chonhinh",
+    "bai": "Bài 23 · tr.101",
+    "hoi": "Hoạt động nào là nghỉ ngơi KHÔNG hợp lí?",
+    "hinhs": [
+     "nn_ngudays",
+     "nn_tivi",
+     "nn_bien"
+    ],
+    "dung": 1,
+    "giai": "Xem ti vi đến tối muộn là không hợp lí. Vận động và nghỉ ngơi hợp lí giúp cơ thể khoẻ mạnh."
+   },
+   {
+    "loai": "dungsai",
+    "bai": "Bài 24 · tr.102",
+    "hinh": "rieng_tu",
+    "hoi": "Không được cho người khác chạm vào miệng, ngực, giữa hai đùi và mông của mình.",
+    "dung": true,
+    "giai": "Đúng rồi! Đó là những vùng riêng tư cần được bảo vệ."
+   },
+   {
+    "loai": "keotha",
+    "bai": "Bài 24 · tr.103",
+    "hoi": "Hành động nào an toàn, hành động nào không an toàn?",
+    "nhom": [
+     "😊 An toàn",
+     "☹️ Không an toàn"
+    ],
+    "the": [
+     {
+      "hinh": "at_om",
+      "ten": "",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "at_nguoila",
+      "ten": "",
+      "vao": [
+       1
+      ]
+     },
+     {
+      "hinh": "at_tam",
+      "ten": "",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "at_batnat",
+      "ten": "",
+      "vao": [
+       1
+      ]
+     },
+     {
+      "hinh": "at_bacsi",
+      "ten": "",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "at_da",
+      "ten": "",
+      "vao": [
+       1
+      ]
+     }
+    ],
+    "giai": "Bố ôm con, mẹ tắm cho con, bác sĩ khám khi có bố mẹ bên cạnh là an toàn. Người lạ kéo tay, bị bắt nạt, bị đá là không an toàn."
+   },
+   {
+    "loai": "chon",
+    "bai": "Bài 24 · tr.104",
+    "hinh": "goi_111",
+    "hoi": "Khi gặp tình huống không an toàn, em có thể làm gì?",
+    "chon": [
+     "Gọi điện cho bố mẹ hoặc gọi tổng đài 111",
+     "Đi theo người lạ",
+     "Im lặng, không nói với ai"
+    ],
+    "dung": 0,
+    "giai": "Hãy đi cùng bố mẹ, bạn bè; gọi người lớn khi cần giúp đỡ. Có thể gọi tổng đài 111."
+   },
+   {
+    "loai": "chon",
+    "bai": "Bài 26 · tr.110",
+    "hinh": "dem",
+    "hoi": "Vào ban đêm, em có thể nhìn thấy gì trên bầu trời?",
+    "chon": [
+     "Mặt Trời chói chang",
+     "Mây, Mặt Trăng và các vì sao",
+     "Cầu vồng"
+    ],
+    "dung": 1,
+    "giai": "Ban ngày nhìn thấy mây và Mặt Trời; ban đêm nhìn thấy mây, Mặt Trăng và các vì sao."
+   },
+   {
+    "loai": "keotha",
+    "bai": "Bài 26 · tr.113",
+    "hoi": "Hoạt động nào diễn ra vào ban ngày, ban đêm?",
+    "nhom": [
+     "☀️ Ban ngày",
+     "🌙 Ban đêm"
+    ],
+    "the": [
+     {
+      "hinh": "nd_choi",
+      "ten": "",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "nd_ngu",
+      "ten": "",
+      "vao": [
+       1
+      ]
+     },
+     {
+      "hinh": "nd_hoc",
+      "ten": "",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "nd_toi",
+      "ten": "",
+      "vao": [
+       1
+      ]
+     }
+    ],
+    "giai": "Đi học, vui chơi ngoài trời vào ban ngày. Học bài buổi tối và đi ngủ vào ban đêm."
+   },
+   {
+    "loai": "dungsai",
+    "bai": "Bài 26 · tr.108",
+    "hinh": "nhin_mt",
+    "hoi": "Em có thể nhìn thẳng vào Mặt Trời.",
+    "dung": false,
+    "giai": "Sai rồi! Không được nhìn trực tiếp vào Mặt Trời. Nhớ đội mũ, nón khi đi dưới trời nắng."
+   },
+   {
+    "loai": "chonhinh",
+    "bai": "Bài 27 · tr.116",
+    "hoi": "Hình nào cho biết trời có gió?",
+    "hinhs": [
+     "tt_gio",
+     "tt_lang"
+    ],
+    "dung": 0,
+    "giai": "Lá cờ bay phấp phới, chong chóng quay: trời có gió."
+   },
+   {
+    "loai": "keotha",
+    "bai": "Bài 27–28 · tr.115, 120",
+    "hoi": "Chọn đồ dùng phù hợp với thời tiết.",
+    "nhom": [
+     "🌧️ Trời mưa",
+     "☀️ Trời nắng",
+     "❄️ Trời lạnh"
+    ],
+    "the": [
+     {
+      "hinh": "tt_aomua",
+      "ten": "Áo mưa",
+      "vao": [
+       0
+      ]
+     },
+     {
+      "hinh": "tt_muvanh",
+      "ten": "Mũ",
+      "vao": [
+       1
+      ]
+     },
+     {
+      "hinh": "tt_aophao",
+      "ten": "Áo ấm",
+      "vao": [
+       2
+      ]
+     },
+     {
+      "hinh": "tt_o",
+      "ten": "Ô",
+      "vao": [
+       0,
+       1
+      ]
+     },
+     {
+      "hinh": "tt_aoba",
+      "ten": "Áo, quần mỏng",
+      "vao": [
+       1
+      ]
+     }
+    ],
+    "giai": "Cần theo dõi dự báo thời tiết để lựa chọn trang phục phù hợp."
+   },
+   {
+    "loai": "chonhinh",
+    "bai": "Bài 27 · tr.117",
+    "hoi": "Thời tiết nào chúng ta KHÔNG nên ra ngoài?",
+    "hinhs": [
+     "tt_dieu",
+     "tt_bao"
+    ],
+    "dung": 1,
+    "giai": "Trời giông bão, mưa to, gió mạnh thì không nên ra ngoài."
+   },
+   {
+    "loai": "dungsai",
+    "bai": "Bài 27 · tr.115",
+    "hinh": "set",
+    "hoi": "Trú mưa dưới gốc cây to khi có sấm sét là an toàn.",
+    "dung": false,
+    "giai": "Sai rồi! Khi có sấm sét, không đứng trú dưới gốc cây to."
+   }
+  ]
+ }
 ];
 
 </script>
