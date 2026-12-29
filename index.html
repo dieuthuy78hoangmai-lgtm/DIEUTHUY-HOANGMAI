@@ -67,6 +67,11 @@ section{position:relative;overflow:hidden}
 .chan-ngua{display:block;width:46px;height:46px;margin:0 auto 6px}
 @media(max-width:760px){.hero .rong{grid-template-columns:1fr}.tranh{max-width:380px;margin:0 auto}}
 @media(prefers-reduced-motion:reduce){.ngua,.noi,.deco{animation:none!important}*{transition:none!important;scroll-behavior:auto!important}}
+.chon-lop{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 6px}
+.chon-lop a{text-decoration:none;font-weight:700;color:var(--xanh2);background:#fff;border:1.5px solid var(--xanh);border-radius:999px;padding:8px 20px}
+.chon-lop a:hover{background:#e1f4e6}
+.ten-lop{margin:30px 0 14px;font-size:23px;color:var(--xanh2);border-left:6px solid var(--cam);padding-left:12px;scroll-margin-top:110px}
+.luoi.theo-lop{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
 </style>
 </head>
 <body>
@@ -177,14 +182,16 @@ section{position:relative;overflow:hidden}
 
 <section id="bai-giang"><svg class="deco t1" style="right:6%;top:24px;width:44px" viewBox="0 0 24 24"><use href="#d-tao"/></svg><svg class="deco t2" style="right:15%;top:56px;width:60px" viewBox="0 0 24 24"><use href="#d-may"/></svg><svg class="deco t3" style="right:3%;top:80px;width:30px" viewBox="0 0 24 24"><use href="#d-sao"/></svg><div class="rong">
   <h2 class="tieude">Kho bài giảng & học liệu</h2>
-  <p class="mota">Học liệu cô giáo tự soạn cho lớp 1, chia sẻ để đồng nghiệp và phụ huynh tham khảo. Học liệu sẽ được đăng tại đây. Tài liệu chỉ gồm nội dung do cô giáo tự soạn, không dùng ảnh hay tên học sinh.</p>
-  <div class="luoi">
-    <div class="the"><div class="bieu b3">🎧</div><h3>Bài giảng e-learning: Các giác quan của cơ thể</h3>
-      <p>Bài giảng điện tử Tự nhiên và Xã hội lớp 1 (Bài 21) để học sinh tự học: có lời giảng, hình minh hoạ, câu hỏi xen giữa bài và trò chơi kéo thả, nối. Học sinh làm được ở nhà, có giải thích khi trả lời sai.</p>
-      <p style="margin-top:12px"><a class="nut" href="e-learning-cac-giac-quan.html" target="_blank" rel="noopener">Học thử</a></p></div>
+  <p class="mota">Học liệu cô giáo tự soạn, xếp theo từng lớp từ lớp 1 đến lớp 5, chia sẻ để đồng nghiệp và phụ huynh tham khảo. Học liệu sẽ được đăng tại đây. Tài liệu chỉ gồm nội dung do cô giáo tự soạn, không dùng ảnh hay tên học sinh.</p>
+  <div class="chon-lop"><a href="#lop-1">Lớp 1</a><a href="#lop-2">Lớp 2</a><a href="#lop-3">Lớp 3</a><a href="#lop-4">Lớp 4</a><a href="#lop-5">Lớp 5</a></div>
+  <h3 class="ten-lop" id="lop-1">Lớp 1</h3>
+  <div class="luoi theo-lop">
     <div class="the"><div class="bieu b4">📘</div><h3>Sổ tay kiến thức Toán 1 – sách lật điện tử</h3>
       <p>Sổ tay tóm tắt 24 bài học có kiến thức mới của Toán 1 (bộ Kết nối tri thức), mỗi bài một trang: Cùng khám phá, Em cần nhớ, Mẹo nhớ nhanh, Cẩn thận nhé, Thử ngay (có đáp án). Lật trang như sách thật trên máy tính, ti vi, điện thoại; chọn nhanh bài cần xem ở mục lục. Phụ huynh dùng để kèm con ôn bài ở nhà.</p>
       <p style="margin-top:12px"><a class="nut" href="so-tay-toan-1.html" target="_blank" rel="noopener">Mở sổ tay</a></p></div>
+    <div class="the"><div class="bieu b4">🔤</div><h3>Sổ tay kiến thức Tiếng Việt 1 – sách lật điện tử</h3>
+      <p>Sổ tay Tiếng Việt lớp 1 (bộ Kết nối tri thức): tập một mỗi bài âm, vần một trang (chữ to, ghép tiếng, từ khoá có hình, lỗi hay mắc, bài tự luyện); tập hai mỗi chủ đề một trang (bài đọc, vần khó, điều cần nhớ). Lật trang như sách thật trên máy tính, ti vi, điện thoại. Phụ huynh dùng để cùng con ôn đọc, viết ở nhà.</p>
+      <p style="margin-top:12px"><a class="nut" href="so-tay-tieng-viet-1.html" target="_blank" rel="noopener">Mở sổ tay</a></p></div>
     <div class="the"><div class="bieu b1">🌱</div><h3>Sổ tay kiến thức Tự nhiên và Xã hội 1 – sách lật điện tử</h3>
       <p>Sổ tay tóm tắt 22 bài học có kiến thức mới của Tự nhiên và Xã hội lớp 1 (bộ Kết nối tri thức), mỗi bài một trang: Cùng khám phá, Em cần nhớ, Mẹo nhớ nhanh, Cẩn thận nhé, Thử ngay (có đáp án). Lật trang như sách thật trên máy tính, ti vi, điện thoại. Phụ huynh dùng để kèm con ôn bài ở nhà.</p>
       <p style="margin-top:12px"><a class="nut" href="so-tay-tnxh-1.html" target="_blank" rel="noopener">Mở sổ tay</a></p></div>
@@ -194,9 +201,12 @@ section{position:relative;overflow:hidden}
     <div class="the"><div class="bieu b2">🎒</div><h3>Sổ tay kiến thức Hoạt động trải nghiệm 1 – sách lật điện tử</h3>
       <p>Sổ tay tóm tắt đủ 21 bài Hoạt động trải nghiệm lớp 1 (bộ Kết nối tri thức), mỗi bài một trang: Cùng khám phá, Em cần nhớ, Mẹo nhớ nhanh, Cẩn thận nhé, Thử ngay (có đáp án). Lật trang như sách thật trên máy tính, ti vi, điện thoại. Phụ huynh dùng để cùng con rèn kĩ năng sống ở nhà.</p>
       <p style="margin-top:12px"><a class="nut" href="so-tay-hdtn-1.html" target="_blank" rel="noopener">Mở sổ tay</a></p></div>
-    <div class="the"><div class="bieu b4">🔤</div><h3>Sổ tay kiến thức Tiếng Việt 1 – sách lật điện tử</h3>
-      <p>Sổ tay Tiếng Việt lớp 1 (bộ Kết nối tri thức): tập một mỗi bài âm, vần một trang (chữ to, ghép tiếng, từ khoá có hình, lỗi hay mắc, bài tự luyện); tập hai mỗi chủ đề một trang (bài đọc, vần khó, điều cần nhớ). Lật trang như sách thật trên máy tính, ti vi, điện thoại. Phụ huynh dùng để cùng con ôn đọc, viết ở nhà.</p>
-      <p style="margin-top:12px"><a class="nut" href="so-tay-tieng-viet-1.html" target="_blank" rel="noopener">Mở sổ tay</a></p></div>
+    <div class="the"><div class="bieu b3">🎧</div><h3>Bài giảng e-learning: Các giác quan của cơ thể</h3>
+      <p>Bài giảng điện tử Tự nhiên và Xã hội lớp 1 (Bài 21) để học sinh tự học: có lời giảng, hình minh hoạ, câu hỏi xen giữa bài và trò chơi kéo thả, nối. Học sinh làm được ở nhà, có giải thích khi trả lời sai.</p>
+      <p style="margin-top:12px"><a class="nut" href="e-learning-cac-giac-quan.html" target="_blank" rel="noopener">Học thử</a></p></div>
+  </div>
+  <h3 class="ten-lop" id="lop-2">Lớp 2</h3>
+  <div class="luoi theo-lop">
     <div class="the"><div class="bieu b1">📗</div><h3>Sổ tay kiến thức Toán 2 – sách lật điện tử</h3>
       <p>Sổ tay tóm tắt 44 bài học có kiến thức mới của Toán 2 (bộ Kết nối tri thức), mỗi bài một trang: Cùng khám phá, Em cần nhớ, Mẹo nhớ nhanh, Cẩn thận nhé, Thử ngay (có đáp án). Lật trang như sách thật trên máy tính, ti vi, điện thoại; chọn nhanh bài cần xem ở mục lục. Phụ huynh dùng để kèm con ôn bài ở nhà.</p>
       <p style="margin-top:12px"><a class="nut" href="so-tay-toan-2.html" target="_blank" rel="noopener">Mở sổ tay</a></p></div>
@@ -212,6 +222,9 @@ section{position:relative;overflow:hidden}
     <div class="the"><div class="bieu b4">🎒</div><h3>Sổ tay kiến thức Hoạt động trải nghiệm 2 – sách lật điện tử</h3>
       <p>Sổ tay tóm tắt đủ 35 tuần Hoạt động trải nghiệm lớp 2 (bộ Kết nối tri thức), mỗi tuần một trang: Cùng khám phá, Em cần nhớ, Mẹo nhớ nhanh, Cẩn thận nhé, Thử ngay (có đáp án). Lật trang như sách thật trên máy tính, ti vi, điện thoại; chọn nhanh tuần cần xem ở mục lục. Phụ huynh dùng để cùng con rèn kĩ năng sống ở nhà.</p>
       <p style="margin-top:12px"><a class="nut" href="so-tay-hdtn-2.html" target="_blank" rel="noopener">Mở sổ tay</a></p></div>
+  </div>
+  <h3 class="ten-lop" id="lop-3">Lớp 3</h3>
+  <div class="luoi theo-lop">
     <div class="the"><div class="bieu b1">📐</div><h3>Sổ tay kiến thức Toán 3 – sách lật điện tử</h3>
       <p>Sổ tay tóm tắt 51 bài học có kiến thức mới của Toán 3 (bộ Kết nối tri thức), mỗi bài một trang: Cùng khám phá, Em cần nhớ, Mẹo nhớ nhanh, Cẩn thận nhé, Thử ngay (có đáp án); đủ bảng nhân, bảng chia, cách đặt tính từng bước. Lật trang như sách thật trên máy tính, ti vi, điện thoại; chọn nhanh bài cần xem ở mục lục. Phụ huynh dùng để kèm con ôn bài ở nhà.</p>
       <p style="margin-top:12px"><a class="nut" href="so-tay-toan-3.html" target="_blank" rel="noopener">Mở sổ tay</a></p></div>
@@ -227,6 +240,9 @@ section{position:relative;overflow:hidden}
     <div class="the"><div class="bieu b1">🎒</div><h3>Sổ tay kiến thức Hoạt động trải nghiệm 3 – sách lật điện tử</h3>
       <p>Sổ tay tóm tắt đủ 35 tuần Hoạt động trải nghiệm lớp 3 (bộ Kết nối tri thức), mỗi tuần một trang: Cùng khám phá, Em cần nhớ, Mẹo nhớ nhanh, Cẩn thận nhé, Thử ngay (có đáp án). Lật trang như sách thật trên máy tính, ti vi, điện thoại; chọn nhanh tuần cần xem ở mục lục. Phụ huynh dùng để cùng con thực hành ở nhà.</p>
       <p style="margin-top:12px"><a class="nut" href="so-tay-hdtn-3.html" target="_blank" rel="noopener">Mở sổ tay</a></p></div>
+  </div>
+  <h3 class="ten-lop" id="lop-4">Lớp 4</h3>
+  <div class="luoi theo-lop">
     <div class="the"><div class="bieu b2">📐</div><h3>Sổ tay kiến thức Toán 4 – sách lật điện tử</h3>
       <p>47 bài có kiến thức mới của Toán 4 (Kết nối tri thức với cuộc sống), mỗi bài một trang: khám phá, điều cần nhớ, mẹo nhớ nhanh và câu thử ngay.</p>
       <p style="margin-top:12px"><a class="nut" href="so-tay-toan-4.html" target="_blank" rel="noopener">Mở sổ tay</a></p></div>
@@ -239,18 +255,21 @@ section{position:relative;overflow:hidden}
     <div class="the"><div class="bieu b1">🗺️</div><h3>Sổ tay kiến thức Lịch sử và Địa lí 4 – sách lật điện tử</h3>
       <p>25 bài học mới, mỗi bài một trang: đọc bản đồ, trục thời gian, thiên nhiên, con người và di sản các vùng đất nước, kèm mẹo nhớ và câu hỏi thử ngay.</p>
       <p style="margin-top:12px"><a class="nut" href="so-tay-lich-su-dia-li-4.html" target="_blank" rel="noopener">Mở sổ tay</a></p></div>
-    <div class="the"><div class="bieu b2">🧮</div><h3>Sổ tay kiến thức Toán 5 – sách lật điện tử</h3>
-      <p>40 bài có kiến thức mới theo SGK Toán 5 Kết nối tri thức: số thập phân, tỉ số phần trăm, diện tích, thể tích, vận tốc; có mẹo nhớ và câu hỏi thử ngay.</p>
-      <p style="margin-top:12px"><a class="nut" href="so-tay-toan-5.html" target="_blank" rel="noopener">Mở sổ tay</a></p></div>
-    <div class="the"><div class="bieu b2">📖</div><h3>Sổ tay kiến thức Tiếng Việt 5 – sách lật điện tử</h3>
-      <p>62 bài học, mỗi bài một trang: tóm tắt bài đọc, luyện từ và câu, các bước viết, mẹo nhớ và câu hỏi thử ngay có đáp án.</p>
-      <p style="margin-top:12px"><a class="nut" href="so-tay-tieng-viet-5.html" target="_blank" rel="noopener">Mở sổ tay</a></p></div>
     <div class="the"><div class="bieu b2">💗</div><h3>Sổ tay kiến thức Đạo đức 4 – sách lật điện tử</h3>
       <p>9 bài học, mỗi bài một trang: câu chuyện, việc nên làm và không nên làm, mẹo nhớ và câu hỏi thử ngay có đáp án.</p>
       <p style="margin-top:12px"><a class="nut" href="so-tay-dao-duc-4.html" target="_blank" rel="noopener">Mở sổ tay</a></p></div>
     <div class="the"><div class="bieu b2">🧭</div><h3>Sổ tay kiến thức Hoạt động trải nghiệm 4 – sách lật điện tử</h3>
       <p>35 tuần trải nghiệm, mỗi tuần một trang: việc cần làm theo từng bước, điều cần nhớ, mẹo hay và câu hỏi thử ngay có đáp án.</p>
       <p style="margin-top:12px"><a class="nut" href="so-tay-hdtn-4.html" target="_blank" rel="noopener">Mở sổ tay</a></p></div>
+  </div>
+  <h3 class="ten-lop" id="lop-5">Lớp 5</h3>
+  <div class="luoi theo-lop">
+    <div class="the"><div class="bieu b2">🧮</div><h3>Sổ tay kiến thức Toán 5 – sách lật điện tử</h3>
+      <p>40 bài có kiến thức mới theo SGK Toán 5 Kết nối tri thức: số thập phân, tỉ số phần trăm, diện tích, thể tích, vận tốc; có mẹo nhớ và câu hỏi thử ngay.</p>
+      <p style="margin-top:12px"><a class="nut" href="so-tay-toan-5.html" target="_blank" rel="noopener">Mở sổ tay</a></p></div>
+    <div class="the"><div class="bieu b2">📖</div><h3>Sổ tay kiến thức Tiếng Việt 5 – sách lật điện tử</h3>
+      <p>62 bài học, mỗi bài một trang: tóm tắt bài đọc, luyện từ và câu, các bước viết, mẹo nhớ và câu hỏi thử ngay có đáp án.</p>
+      <p style="margin-top:12px"><a class="nut" href="so-tay-tieng-viet-5.html" target="_blank" rel="noopener">Mở sổ tay</a></p></div>
     <div class="the"><div class="bieu b2">🧪</div><h3>Sổ tay kiến thức Khoa học 5 – sách lật điện tử</h3>
       <p>24 bài theo sách Kết nối tri thức, mỗi bài một trang: khám phá, điều cần nhớ, mẹo nhớ nhanh và câu hỏi thử ngay.</p>
       <p style="margin-top:12px"><a class="nut" href="so-tay-khoa-hoc-5.html" target="_blank" rel="noopener">Mở sổ tay</a></p></div>
